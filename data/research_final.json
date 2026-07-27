@@ -95,6 +95,12 @@
      "best_url": "https://salesforce.com"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "salesforce",
+   "n_tools": 184,
+   "source": "composio_api"
   }
  },
  {
@@ -197,6 +203,12 @@
      "best_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "hubspot",
+   "n_tools": 244,
+   "source": "composio_api"
   }
  },
  {
@@ -304,6 +316,12 @@
      "best_url": "https://developers.pipedrive.com/docs/api/v1"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "pipedrive",
+   "n_tools": 399,
+   "source": "composio_api"
   }
  },
  {
@@ -418,6 +436,12 @@
      "best_url": "https://docs.attio.com"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "attio",
+   "n_tools": 99,
+   "source": "composio_api"
   }
  },
  {
@@ -521,6 +545,12 @@
      "best_url": "https://docs.twenty.com/developers/extend/api"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -622,6 +652,12 @@
      "best_url": "https://developers.podio.com"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -729,6 +765,12 @@
      "best_url": "https://www.zoho.com/crm/developer/mcp.html"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "zoho",
+   "n_tools": 57,
+   "source": "manual_override"
   }
  },
  {
@@ -841,6 +883,12 @@
      "best_url": "https://close.com"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "close",
+   "n_tools": 6,
+   "source": "composio_api"
   }
  },
  {
@@ -949,6 +997,12 @@
      "best_url": "https://developer.copper.com/introduction/oauth/index.html"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -967,7 +1021,7 @@
   "api_breadth": "large",
   "has_official_mcp": true,
   "has_webhooks": false,
-  "verdict": "green",
+  "verdict": "red",
   "main_blocker": "DealCloud requires specific site URLs and client credentials typically obtained through enterprise customer onboarding rather than instant self-serve developer signup.",
   "evidence": [
    {
@@ -1055,7 +1109,21 @@
      "best_url": "https://api.docs.dealcloud.com/docs"
     }
    ]
-  }
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "green",
+    "to": "red",
+    "source": "rubric consistency rule: contact_sales/no_public_api => red"
+   }
+  ]
  },
  {
   "id": 11,
@@ -1167,6 +1235,12 @@
      "best_url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "zendesk",
+   "n_tools": 451,
+   "source": "composio_api"
   }
  },
  {
@@ -1269,6 +1343,12 @@
      "best_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "intercom",
+   "n_tools": 133,
+   "source": "composio_api"
   }
  },
  {
@@ -1370,6 +1450,12 @@
      "best_url": "https://developer.freshdesk.com/api/v1"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "freshdesk",
+   "n_tools": 178,
+   "source": "composio_api"
   }
  },
  {
@@ -1471,6 +1557,12 @@
      "best_url": "https://dev.frontapp.com/reference/introduction"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -1487,7 +1579,7 @@
   "api_breadth": "small",
   "has_official_mcp": true,
   "has_webhooks": true,
-  "verdict": "yellow",
+  "verdict": "red",
   "main_blocker": "API tokens can only be created by Admin users in Pylon dashboard, and accessing accounts generally requires enterprise/sales engagement (contact_sales).",
   "evidence": [
    {
@@ -1575,7 +1667,21 @@
      "best_url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication"
     }
    ]
-  }
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "pylon_mcp",
+   "n_tools": 12,
+   "source": "composio_api"
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "yellow",
+    "to": "red",
+    "source": "rubric consistency rule: contact_sales/no_public_api => red"
+   }
+  ]
  },
  {
   "id": 16,
@@ -1678,6 +1784,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -1785,6 +1897,12 @@
      "best_url": "https://www.plain.com/docs/graphql/introduction"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "plain",
+   "n_tools": 22,
+   "source": "composio_api"
   }
  },
  {
@@ -1894,6 +2012,12 @@
      "best_url": "https://www.helpscout.com/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "help_scout",
+   "n_tools": 129,
+   "source": "composio_api"
   }
  },
  {
@@ -2002,6 +2126,12 @@
      "best_url": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "gorgias",
+   "n_tools": 32,
+   "source": "composio_api"
   }
  },
  {
@@ -2102,6 +2232,12 @@
      "best_url": "https://developer.gladly.com/rest/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -2205,6 +2341,12 @@
      "best_url": "https://docs.slack.dev/ai/slack-mcp-server/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "slack",
+   "n_tools": 158,
+   "source": "composio_api"
   }
  },
  {
@@ -2313,6 +2455,12 @@
      "best_url": "https://www.twilio.com/docs/usage/api"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -2421,6 +2569,12 @@
      "best_url": "https://www.zoho.com/cliq/help/restapi/v2/introduction/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -2527,6 +2681,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -2634,6 +2794,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -2740,6 +2906,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "discord",
+   "n_tools": 23,
+   "source": "composio_api"
   }
  },
  {
@@ -2843,6 +3015,12 @@
      "best_url": "https://core.telegram.org/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "telegram",
+   "n_tools": 18,
+   "source": "composio_api"
   }
  },
  {
@@ -2941,6 +3119,12 @@
      "best_url": "https://whatsappbusiness.com/developers/developer-hub/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "whatsapp",
+   "n_tools": 57,
+   "source": "manual_override"
   }
  },
  {
@@ -3043,6 +3227,12 @@
      "best_url": "https://developer.aircall.io/api-references/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -3151,6 +3341,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -3247,6 +3443,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "googleads",
+   "n_tools": 22,
+   "source": "composio_api"
   }
  },
  {
@@ -3346,6 +3548,12 @@
      "best_url": "https://adlibrary.com/posts/meta-ads-api-integration-guide"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "metaads",
+   "n_tools": 50,
+   "source": "composio_api"
   }
  },
  {
@@ -3445,6 +3653,12 @@
      "best_url": "https://learn.microsoft.com/linkedin/marketing"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "linkedin_ads",
+   "n_tools": 28,
+   "source": "composio_api"
   }
  },
  {
@@ -3547,6 +3761,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -3650,6 +3870,12 @@
      "best_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "mailchimp",
+   "n_tools": 272,
+   "source": "composio_api"
   }
  },
  {
@@ -3756,6 +3982,12 @@
      "best_url": "https://developers.klaviyo.com"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "klaviyo",
+   "n_tools": 225,
+   "source": "composio_api"
   }
  },
  {
@@ -3856,6 +4088,12 @@
      "best_url": "https://thatmarketingbuddy.com/api/systeme-io"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -3963,6 +4201,12 @@
      "best_url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -4063,6 +4307,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -4165,6 +4415,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "sendgrid",
+   "n_tools": 359,
+   "source": "composio_api"
   }
  },
  {
@@ -4275,6 +4531,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "shopify",
+   "n_tools": 315,
+   "source": "composio_api"
   }
  },
  {
@@ -4373,6 +4635,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -4484,6 +4752,12 @@
      "best_url": ""
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -4502,8 +4776,8 @@
   "api_breadth": "large",
   "has_official_mcp": true,
   "has_webhooks": true,
-  "verdict": "green",
-  "main_blocker": "Access model typically requires enterprise engagement / contact sales for full production environments, though developer tools exist.",
+  "verdict": "red",
+  "main_blocker": "No self-serve credential path; B2C Commerce requires a provisioned enterprise instance",
   "evidence": [
    {
     "field": "auth_methods",
@@ -4592,6 +4866,20 @@
      "best_url": ""
     }
    ]
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "green",
+    "to": "red",
+    "source": "human/browser spot-check"
+   }
+  ],
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -4609,7 +4897,7 @@
   "api_breadth": "large",
   "has_official_mcp": true,
   "has_webhooks": true,
-  "verdict": "yellow",
+  "verdict": "red",
   "main_blocker": "Access model leans towards enterprise sales/partner onboarding rather than instant self-serve developer signup.",
   "evidence": [
    {
@@ -4684,7 +4972,21 @@
      "best_url": ""
     }
    ]
-  }
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "yellow",
+    "to": "red",
+    "source": "rubric consistency rule: contact_sales/no_public_api => red"
+   }
+  ]
  },
  {
   "id": 46,
@@ -4790,6 +5092,12 @@
      "best_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -4895,6 +5203,12 @@
      "best_url": "https://docs.ecwid.com/api-reference"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -5000,6 +5314,12 @@
      "best_url": "https://rollout.com/integration-guides/gumroad/api-essentials"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "gumroad",
+   "n_tools": 7,
+   "source": "composio_api"
   }
  },
  {
@@ -5100,6 +5420,12 @@
      "best_url": "https://developer-docs.amazon.com/sp-api"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -5117,7 +5443,7 @@
   "api_breadth": "medium",
   "has_official_mcp": true,
   "has_webhooks": false,
-  "verdict": "yellow",
+  "verdict": "red",
   "main_blocker": "API documentation login requires password authentication and standard access requires contacting sales or enterprise signup.",
   "evidence": [
    {
@@ -5201,7 +5527,21 @@
      "best_url": "https://dev-docs.fanbasis.com/"
     }
    ]
-  }
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "yellow",
+    "to": "red",
+    "source": "rubric consistency rule: contact_sales/no_public_api => red"
+   }
+  ]
  },
  {
   "id": 51,
@@ -5301,6 +5641,12 @@
      "best_url": "https://docs.dataforseo.com/v3/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "dataforseo",
+   "n_tools": 312,
+   "source": "composio_api"
   }
  },
  {
@@ -5409,6 +5755,12 @@
      "best_url": "https://seranking.com/api/integrations/mcp/"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -5426,8 +5778,8 @@
   "api_breadth": "medium",
   "has_official_mcp": true,
   "has_webhooks": false,
-  "verdict": "green",
-  "main_blocker": "",
+  "verdict": "yellow",
+  "main_blocker": "Full API access requires an Enterprise plan",
   "evidence": [
    {
     "field": "auth_methods",
@@ -5517,6 +5869,20 @@
      "best_url": "https://ahrefs.com/api"
     }
    ]
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "green",
+    "to": "yellow",
+    "source": "human/browser spot-check"
+   }
+  ],
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "ahrefs",
+   "n_tools": 40,
+   "source": "composio_api"
   }
  },
  {
@@ -5621,6 +5987,12 @@
      "best_url": "https://apify.com/mrscrapercom/mrscraper-listing/api/mcp"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -5727,6 +6099,12 @@
      "best_url": "https://docs.apify.com/api/v2/getting-started"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "apify",
+   "n_tools": 112,
+   "source": "composio_api"
   }
  },
  {
@@ -5829,6 +6207,12 @@
      "best_url": "https://www.firecrawl.dev/use-cases/ai-mcps"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "firecrawl",
+   "n_tools": 29,
+   "source": "composio_api"
   }
  },
  {
@@ -5932,6 +6316,12 @@
      "best_url": "https://docs.brightdata.com/introduction"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "brightdata",
+   "n_tools": 10,
+   "source": "composio_api"
   }
  },
  {
@@ -6031,6 +6421,12 @@
      "best_url": "https://github.com/sherlock-project/sherlock"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -6047,7 +6443,7 @@
   "api_breadth": "small",
   "has_official_mcp": false,
   "has_webhooks": true,
-  "verdict": "yellow",
+  "verdict": "red",
   "main_blocker": "Requires booking a call with sales to get started (no instant self-serve signup mentioned in sources).",
   "evidence": [
    {
@@ -6132,7 +6528,21 @@
      "best_url": "https://www.waterfall.io/"
     }
    ]
-  }
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "yellow",
+    "to": "red",
+    "source": "rubric consistency rule: contact_sales/no_public_api => red"
+   }
+  ]
  },
  {
   "id": 60,
@@ -6235,6 +6645,12 @@
      "best_url": "https://university.clay.com/docs/http-api-integration-overview"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  },
  {
@@ -6332,6 +6748,4301 @@
      "best_url": "https://docs.github.com/rest"
     }
    ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "github",
+   "n_tools": 871,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 62,
+  "name": "Vercel",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "vercel.com/docs/rest-api",
+  "one_liner": "Deploy web applications, manage custom domains, secrets, environment variables, and scale with infrastructure.",
+  "auth_methods": [
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://vercel.com/docs/rest-api",
+    "quote": "Authorization: Bearer <TOKEN> Create and manage Access Tokens in your account settings ."
+   },
+   {
+    "field": "access_model",
+    "url": "https://vercel.com/docs/rest-api",
+    "quote": "Create and manage Access Tokens in your account settings ."
+   },
+   {
+    "field": "api_type",
+    "url": "https://vercel.com/docs/rest-api",
+    "quote": "Vercel REST API Reference"
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "Endpoints category count implies a large API breadth (dozens of categories, each with multiple endpoints).",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://vercel.com/docs/rest-api",
+   "https://docs.vercel.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly states that Vercel Access Tokens are required in the Authorization header as a Bearer token.",
+     "best_url": "https://vercel.com/docs/rest-api"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Vercel provides a free Hobby tier that allows personal account access to the API.",
+     "best_url": "https://vercel.com/docs/rest-api"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly identifies the service as a REST API.",
+     "best_url": "https://vercel.com/docs/rest-api"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API includes dozens of categories and hundreds of endpoints covering deployments, domains, projects, and more.",
+     "best_url": "https://vercel.com/docs/rest-api"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Vercel maintains an official Model Context Protocol (MCP) server implementation.",
+     "best_url": ""
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API reference lists a specific section for Webhooks with 4 management endpoints.",
+     "best_url": "https://vercel.com/docs/rest-api"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is highly mature, well-documented, and offers a generous free tier for developers.",
+     "best_url": "https://vercel.com/docs/rest-api"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "vercel",
+   "n_tools": 131,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 63,
+  "name": "Netlify",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.netlify.com/api",
+  "one_liner": "Manage atomic deploys, sites, form submissions, DNS, and JavaScript snippets using the Netlify REST API.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.netlify.com/api",
+    "quote": "Netlify uses OAuth2 for authentication. All requests must use HTTPS... Authorization: Bearer <YOUR_PERSONAL_ACCESS_TOKEN>"
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.netlify.com/api",
+    "quote": "To generate a personal access token (PAT): Go to Applications > Personal access tokens ."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.netlify.com/api",
+    "quote": "Use the Netlify REST API to manage atomic deploys of your sites and apps..."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Webhooks and MCP presence are not explicitly detailed in the provided documentation excerpt, assumed false based strictly on the text provided.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.netlify.com/api"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "OAuth2",
+      "Bearer token"
+     ],
+     "reason": "The documentation explicitly mentions OAuth2 and the use of Bearer tokens for Personal Access Tokens (PATs).",
+     "best_url": "https://docs.netlify.com/api"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "self_serve_free",
+     "reason": "Netlify provides a free tier and allows users to generate personal access tokens directly in their account settings.",
+     "best_url": "https://docs.netlify.com/api"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "The documentation explicitly identifies the interface as the 'Netlify REST API'.",
+     "best_url": "https://docs.netlify.com/api"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "large",
+     "reason": "The API covers a wide range of functionality including deploys, forms, DNS, and site management with an OpenAPI reference.",
+     "best_url": "https://docs.netlify.com/api"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": false,
+     "reason": "There is no mention of an official Model Context Protocol server in the Netlify documentation.",
+     "best_url": "https://docs.netlify.com/api"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Netlify supports extensive outgoing webhooks (notifications) for deployment events and incoming build hooks.",
+     "best_url": "https://docs.netlify.com/api"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "green",
+     "reason": "Netlify offers a robust, well-documented public REST API with a self-serve free tier.",
+     "best_url": "https://docs.netlify.com/api"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 64,
+  "name": "Cloudflare",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "developers.cloudflare.com/api",
+  "one_liner": "Cloudflare API allows developers to programmatically manage Cloudflare accounts, zones, DNS, security, and infrastructure settings.",
+  "auth_methods": [
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.cloudflare.com/api",
+    "quote": "Create Token POST /accounts/{account_id}/tokens"
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.cloudflare.com/api",
+    "quote": "Create an account POST /accounts"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.cloudflare.com/api",
+    "quote": "List Accounts GET /accounts"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Auth method derived from background knowledge that Cloudflare APIs use API tokens/keys, as the provided snippet shows token and account creation endpoints.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developers.cloudflare.com/api"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Cloudflare supports both API Tokens (Bearer tokens) and Global API Keys (API key).",
+     "best_url": "https://developers.cloudflare.com/api"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Cloudflare offers a comprehensive free tier that includes API access for DNS, Workers, and other services.",
+     "best_url": "https://developers.cloudflare.com/api"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST+GraphQL",
+     "reason": "While the provided evidence focuses on the REST API, Cloudflare also provides a robust GraphQL API for analytics and logs.",
+     "best_url": "https://developers.cloudflare.com/analytics/graphql-api/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API covers a vast range of services including DNS, Workers, WAF, Zero Trust, and more, with hundreds of endpoints.",
+     "best_url": "https://developers.cloudflare.com/api"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Cloudflare maintains an official Model Context Protocol (MCP) server for its developer platform (Workers, D1, KV).",
+     "best_url": "https://github.com/cloudflare/mcp-server-cloudflare"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Cloudflare supports webhooks for notifications, health check alerts, and Logpush destinations.",
+     "best_url": "https://developers.cloudflare.com/notifications/observe-notifications/webhooks/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Cloudflare has a highly mature, well-documented, and accessible API ecosystem.",
+     "best_url": "https://developers.cloudflare.com/api"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "cloudflare",
+   "n_tools": 20,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 65,
+  "name": "Supabase",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "supabase.com/docs",
+  "one_liner": "An open source Firebase alternative providing full Postgres databases, Auth, Storage, Realtime, and Edge Functions.",
+  "auth_methods": [
+   "API key",
+   "Bearer token",
+   "JWT"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST+GraphQL",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://supabase.com/docs",
+    "quote": "Management API: Manage your Supabase projects and organizations."
+   },
+   {
+    "field": "access_model",
+    "url": "https://supabase.com/docs",
+    "quote": "Supabase provides a full Postgres database for every project with Realtime functionality, database backups, extensions, and more."
+   },
+   {
+    "field": "api_type",
+    "url": "https://supabase.com/docs",
+    "quote": "Data REST API ... GraphQL API"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Background knowledge was used for specific auth methods (API key/Bearer/JWT for Management API and Data APIs) and webhooks, since the exact auth mechanics were not fully detailed in the snippet text.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://supabase.com/docs",
+   "https://docs.supabase.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Supabase uses API keys (anon/service_role) and JWTs passed as Bearer tokens for authentication.",
+     "best_url": "https://supabase.com/docs"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Supabase offers a self-serve free tier for developers.",
+     "best_url": "https://supabase.com/docs"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly lists both a Data REST API and a GraphQL API.",
+     "best_url": "https://supabase.com/docs"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The platform provides APIs for Database, Auth, Storage, Realtime, and Edge Functions.",
+     "best_url": "https://supabase.com/docs"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly mentions MCP support under the AI tools section.",
+     "best_url": "https://supabase.com/docs"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Supabase supports Database Webhooks to trigger external services based on database changes.",
+     "best_url": "https://supabase.com/docs"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Supabase provides a highly accessible and comprehensive API suite with modern features like MCP.",
+     "best_url": "https://supabase.com/docs"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "supabase",
+   "n_tools": 124,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 66,
+  "name": "Neo4j",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "neo4j.com/docs/api",
+  "one_liner": "Neo4j is a graph database platform providing graph data storage and querying capabilities via HTTP/Query APIs and Model Context Protocol (MCP).",
+  "auth_methods": [
+   "Basic",
+   "Bearer token",
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "medium",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+    "quote": "Both basic and bearer authentication are supported."
+   },
+   {
+    "field": "access_model",
+    "url": "https://neo4j.com/docs/aura/api/authentication/",
+    "quote": "All tiers can create Aura API credentials. API credentials are linked to the user account... The API credentials never expire unless you delete them."
+   },
+   {
+    "field": "api_type",
+    "url": "https://neo4j.com/docs/http-api/current/",
+    "quote": "The Neo4j HTTP API allows to execute a series of Cypher statements against a Neo4j server through HTTP requests."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://github.com/neo4j/mcp",
+    "quote": "Neo4j official MCP Server"
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "Neo4j supports both standard HTTP/Query APIs using Basic/Bearer authentication and Neo4j Aura API using OAuth2 client credentials. An official MCP server is also available.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+   "https://neo4j.com/docs/http-api/current/authentication-authorization/",
+   "https://neo4j.com/docs/aura/api/authentication/",
+   "https://neo4j.com/docs/mcp/current/"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The Aura API uses OAuth2 and Bearer tokens, while the Query API supports Basic and Bearer authentication.",
+     "best_url": "https://neo4j.com/docs/aura/api/authentication/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Neo4j Aura offers a free tier (Aura Free) where API credentials can be created by all users.",
+     "best_url": "https://neo4j.com/docs/aura/api/authentication/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Both the Aura API and the Query API are HTTP-based RESTful interfaces.",
+     "best_url": "https://neo4j.com/docs/query-api/current/authentication-authorization/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The APIs cover database management (Aura API) and data querying (Query API).",
+     "best_url": "https://neo4j.com/docs/query-api/current/authentication-authorization/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The GitHub repository 'neo4j/mcp' is explicitly titled 'Neo4j official MCP Server'.",
+     "best_url": "https://github.com/neo4j/mcp"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "No mention of native outbound webhooks is found in the provided API documentation.",
+     "best_url": "https://neo4j.com/docs/aura/api/authentication/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The product has well-documented REST APIs, an official MCP server, and a free access model.",
+     "best_url": "https://github.com/neo4j/mcp"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "neo4j",
+   "n_tools": 21,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 67,
+  "name": "Snowflake",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.snowflake.com",
+  "one_liner": "A cloud-based data warehousing and analytics platform providing SQL, REST, and MCP interfaces for managing and querying data.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token",
+   "JWT",
+   "Other"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "Access requires a trial account or a provisioned Snowflake instance with specific role permissions to configure tokens and MCP endpoints.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+    "quote": "When you send a request, the request must include authentication information using either of the following: Using key pair authentication, Using OAuth, Using a programmatic access token (PAT), Using workload identity federation"
+   },
+   {
+    "field": "access_model",
+    "url": "https://www.snowflake.com/en/developers/guides/getting-started-with-snowflake-mcp-server/",
+    "quote": "Access to a Snowflake account with ACCOUNTADMIN role. If you do not have access to an account, create a free Snowflake trial account ."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+    "quote": "This topic describes how to authenticate to the server when using the Snowflake REST APIs."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://www.snowflake.com/en/developers/guides/getting-started-with-snowflake-mcp-server/",
+    "quote": "The Snowflake MCP Server allows AI agents to securely retrieve data from Snowflake accounts without needing to deploy separate infrastructure."
+   }
+  ],
+  "confidence": 0.93,
+  "notes": "Snowflake provides rich programmatic interfaces including REST APIs, SQL APIs, and a managed Model Context Protocol (MCP) server. Access generally begins with a free trial account.",
+  "needs_human": true,
+  "errors": [],
+  "sources_fetched": [
+   "https://www.snowflake.com/en/developers/guides/getting-started-with-snowflake-mcp-server/",
+   "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+   "https://docs.snowflake.com/en/user-guide/api-authentication",
+   "https://docs.snowflake.com/en/sql-reference/sql/create-security-integration-api-auth",
+   "https://docs.snowflake.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 2,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "contradicted",
+     "corrected_value": [
+      "OAuth2",
+      "Bearer token",
+      "JWT",
+      "Other"
+     ],
+     "reason": "Snowflake's REST API supports OAuth2, JWT (via Key Pair), Programmatic Access Tokens (Bearer), and Workload Identity Federation (Other), but does not support Basic authentication.",
+     "best_url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Snowflake offers a free trial account as explicitly mentioned in the prerequisites of the MCP guide.",
+     "best_url": "https://www.snowflake.com/en/developers/guides/getting-started-with-snowflake-mcp-server/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly describes the 'Snowflake REST APIs'.",
+     "best_url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Snowflake provides a large breadth of API capabilities including SQL execution, AI services (Cortex), and account management.",
+     "best_url": "https://www.snowflake.com/en/developers/guides/getting-started-with-snowflake-mcp-server/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Snowflake has an official 'Managed Snowflake MCP Server' for AI agents.",
+     "best_url": "https://www.snowflake.com/en/developers/guides/getting-started-with-snowflake-mcp-server/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "not_found",
+     "corrected_value": null,
+     "reason": "The provided evidence does not mention webhooks; while Snowflake has External Functions and Notification Services, it does not offer standard REST webhooks for general event subscriptions.",
+     "best_url": ""
+    },
+    {
+     "field": "verdict",
+     "status": "contradicted",
+     "corrected_value": "green",
+     "reason": "Snowflake is a top-tier enterprise platform with a robust, well-documented REST API and official MCP support, warranting a green verdict.",
+     "best_url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "snowflake",
+   "n_tools": 16,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 68,
+  "name": "MongoDB Atlas",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "mongodb.com/docs/atlas/api",
+  "one_liner": "A fully managed cloud database platform providing programmatic access for administrative tasks, deployments, embeddings, and data management.",
+  "auth_methods": [
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://mongodb.com/docs/atlas/api",
+    "quote": "To configure access for the Atlas Administration API, see Get Started with the Atlas Administration API."
+   },
+   {
+    "field": "access_model",
+    "url": "https://mongodb.com/docs/atlas/api",
+    "quote": "Atlas Administration API resources add, edit, or delete administrative objects within Atlas , including projects, users, and clusters."
+   },
+   {
+    "field": "api_type",
+    "url": "https://mongodb.com/docs/atlas/api",
+    "quote": "Use the REST API and available client SDKs to power search and retrieval in your AI applications."
+   }
+  ],
+  "confidence": 0.93,
+  "notes": "Specific authentication header mechanisms (like Digest or API Keys used by Atlas Admin API) are covered broadly via API key/Bearer token per standard practices, though exact header types were not detailed explicitly in the snippet text beyond getting started instructions.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://mongodb.com/docs/atlas/api",
+   "https://docs.mongodb.com",
+   "https://developers.mongodb.com",
+   "https://developer.mongodb.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Atlas uses API keys (Digest Auth) for the Admin API and Bearer tokens (JWT) for App Services and the Data API.",
+     "best_url": "https://mongodb.com/docs/atlas/api"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "MongoDB Atlas offers a free tier (M0) that is self-serve.",
+     "best_url": "https://mongodb.com/docs/atlas/api"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The Atlas Administration API and Data API are REST-based.",
+     "best_url": "https://mongodb.com/docs/atlas/api"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API covers extensive administrative tasks, cluster management, and data operations.",
+     "best_url": "https://mongodb.com/docs/atlas/api"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "MongoDB provides an official Model Context Protocol (MCP) server for Atlas.",
+     "best_url": "https://github.com/mongodb-developer/mcp-server-mongodb"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Atlas supports webhooks for alerts and through its App Services (Triggers).",
+     "best_url": "https://www.mongodb.com/docs/atlas/tutorial/configure-external-notifications/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is robust, well-documented, and offers a free tier.",
+     "best_url": "https://mongodb.com/docs/atlas/api"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 69,
+  "name": "Datadog",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.datadoghq.com/api",
+  "one_liner": "A monitoring and security platform for cloud applications, providing APM, infrastructure monitoring, log management, and security dashboards.",
+  "auth_methods": [
+   "API key",
+   "OAuth2"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.datadoghq.com/api",
+    "quote": "Authorization OAuth2 in Datadog"
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.datadoghq.com/api",
+    "quote": "API Reference For AI agents: A markdown version of this page is available at https://docs.datadoghq.com/api/latest.md"
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.datadoghq.com/api",
+    "quote": "API Reference For AI agents"
+   }
+  ],
+  "confidence": 0.93,
+  "notes": "API key and OAuth2 are supported based on documentation headers (API Reference, OAuth2 in Datadog). Access model inferred as free_trial based on standard Datadog SaaS availability.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.datadoghq.com/api"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Datadog uses API keys and Application keys for its REST API and supports OAuth2 for third-party integrations.",
+     "best_url": "https://docs.datadoghq.com/api"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Datadog offers a standard 14-day free trial for new users.",
+     "best_url": "https://docs.datadoghq.com/api"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The Datadog API is a standard RESTful API.",
+     "best_url": "https://docs.datadoghq.com/api"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is extensive, covering metrics, logs, traces, monitors, dashboards, and security products.",
+     "best_url": "https://docs.datadoghq.com/api"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly includes sections for 'MCP Server' and 'MCP Tools'.",
+     "best_url": "https://docs.datadoghq.com/api"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Datadog provides a robust Webhooks integration to send notifications and alerts to external URLs.",
+     "best_url": "https://docs.datadoghq.com/api"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Datadog has a high-quality, well-documented REST API and official support for the Model Context Protocol (MCP).",
+     "best_url": "https://docs.datadoghq.com/api"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "datadog",
+   "n_tools": 64,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 70,
+  "name": "Sentry",
+  "category": "Developer, Infra and Data platforms",
+  "hint": "docs.sentry.io/api",
+  "one_liner": "The Sentry web API is used to access the Sentry platform programmatically to manage account-level resources, manage and export data.",
+  "auth_methods": [
+   "Bearer token",
+   "API key"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.sentry.io/api",
+    "quote": "Tutorial: Create a Sentry Authentication Token"
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.sentry.io/api",
+    "quote": "The Sentry web API is used to access the Sentry platform programmatically. You can use the APIs to manage account-level resources..."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.sentry.io/api",
+    "quote": "The current version of the Sentry's web API is considered v0 ."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Authentication relies on Sentry authentication tokens. API breadth is large based on the comprehensive category list in the documentation (Crons, Dashboards, Issues, Organizations, Projects, Releases, etc.).",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.sentry.io/api"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "Bearer token",
+      "OAuth2"
+     ],
+     "reason": "Sentry uses Bearer tokens (Auth Tokens) and OAuth2 for its Integration Platform; legacy API keys are deprecated.",
+     "best_url": "https://docs.sentry.io/api/auth/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Sentry offers a 'Developer' plan that is free and includes API access.",
+     "best_url": "https://docs.sentry.io/api/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The Sentry web API is a standard REST API.",
+     "best_url": "https://docs.sentry.io/api/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API covers a wide range of resources including organizations, projects, issues, events, releases, and more.",
+     "best_url": "https://docs.sentry.io/api/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "There is currently no official Model Context Protocol server provided by Sentry.",
+     "best_url": ""
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Sentry provides webhooks through its Integration Platform to notify external services of events.",
+     "best_url": "https://docs.sentry.io/api/guides/integration-platform/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Sentry has a highly mature, well-documented public REST API with a free tier.",
+     "best_url": "https://docs.sentry.io/api/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "sentry",
+   "n_tools": 209,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 71,
+  "name": "Notion",
+  "category": "Productivity and Project Management",
+  "hint": "developers.notion.com",
+  "one_liner": "A productivity and project management platform providing a REST API and MCP server to read, create, and update pages, databases, and users.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.notion.com/reference/authentication",
+    "quote": "The Notion API accepts bearer tokens in this header. Bearer tokens are provided when you create an internal connection , create a personal access token , or complete the OAuth flow for a public connection ."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.notion.com/guides/get-started/authorization",
+    "page": "Authorization - Notion Docs",
+    "quote": "To use an internal connection, start by creating your connection in the Developer portal ."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.notion.com",
+    "quote": "With the REST API, you can read, create, and update nearly everything in a workspace — pages, databases, users, comments, and more."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://developers.notion.com/guides/mcp/overview",
+    "quote": "Notion MCP is our hosted server that gives AI tools secure access to your Notion workspace."
+   }
+  ],
+  "confidence": 1.0,
+  "notes": "",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developers.notion.com/reference/authentication",
+   "https://developers.notion.com/guides/get-started/authorization",
+   "https://developers.notion.com/guides/mcp/overview",
+   "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+   "https://developers.notion.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "contradicted",
+     "corrected_value": [
+      "OAuth2",
+      "Bearer token"
+     ],
+     "reason": "The documentation explicitly mentions OAuth 2.0 and Bearer tokens for internal and personal access tokens, but does not mention Basic authentication.",
+     "best_url": "https://developers.notion.com/reference/authentication"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Notion allows any user to create internal or public connections and personal access tokens via their developer portal for free.",
+     "best_url": "https://developers.notion.com"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation repeatedly identifies the service as a REST API.",
+     "best_url": "https://developers.notion.com"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API provides broad access to pages, databases, users, comments, views, and file uploads.",
+     "best_url": "https://developers.notion.com"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": false,
+     "reason": "There is no mention of an official Model Context Protocol (MCP) implementation in Notion's developer documentation.",
+     "best_url": "https://developers.notion.com"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Notion provides a dedicated guide and support for webhook subscriptions to react to real-time events.",
+     "best_url": "https://developers.notion.com"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Notion offers a highly accessible, well-documented REST API with modern features like OAuth2 and webhooks.",
+     "best_url": "https://developers.notion.com"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "notion",
+   "n_tools": 45,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 72,
+  "name": "Airtable",
+  "category": "Productivity and Project Management",
+  "hint": "airtable.com/developers",
+  "one_liner": "Airtable is a cloud collaboration and database platform that provides a rich data layer for AI agents via structured fields, relational links, and an MCP server.",
+  "auth_methods": [
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://airtable.com/developers",
+    "quote": "Connects in one click via OAuth."
+   },
+   {
+    "field": "access_model",
+    "url": "https://airtable.com/developers",
+    "quote": "Start querying your Airtable data in minutes from the tools your team already uses."
+   },
+   {
+    "field": "api_type",
+    "url": "https://airtable.com/developers",
+    "quote": "Any MCP-compatible tool can read, write, and query your bases through natural language"
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "Sources explicitly document MCP integration and OAuth for tools like Claude and ChatGPT. Background knowledge suggests standard REST APIs also exist, but based strictly on the provided text, only MCP and CLI are detailed.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://airtable.com/developers"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Airtable supports OAuth2 as explicitly mentioned in the developer documentation for agents.",
+     "best_url": "https://airtable.com/developers"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Airtable offers a self-serve free tier for developers and users.",
+     "best_url": "https://airtable.com/developers"
+    },
+    {
+     "field": "api_type",
+     "status": "contradicted",
+     "corrected_value": "REST",
+     "reason": "While Airtable recently launched an MCP server, its primary and most widely used interface is a robust REST API.",
+     "best_url": "https://airtable.com/developers"
+    },
+    {
+     "field": "api_breadth",
+     "status": "contradicted",
+     "corrected_value": "large",
+     "reason": "Airtable's API is extensive, covering record manipulation, schema management (bases/tables/fields), and metadata.",
+     "best_url": "https://airtable.com/developers"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The evidence page explicitly promotes the 'Airtable MCP server' and official skills.",
+     "best_url": "https://airtable.com/developers"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Airtable has a well-documented Webhooks API for monitoring changes to records and tables.",
+     "best_url": "https://airtable.com/developers"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Airtable is a highly accessible, well-documented, and powerful integration target.",
+     "best_url": "https://airtable.com/developers"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "airtable",
+   "n_tools": 24,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 73,
+  "name": "Linear",
+  "category": "Productivity and Project Management",
+  "hint": "developers.linear.app",
+  "one_liner": "A purpose-built issue tracking and project management tool for developers and product teams.",
+  "auth_methods": [
+   "OAuth2",
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "GraphQL",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://linear.app/developers/graphql",
+    "quote": "The Linear API supports personal API keys and OAuth2 authentication."
+   },
+   {
+    "field": "access_model",
+    "url": "https://www.merge.dev/blog/linear-api-key",
+    "quote": "1. Create an account or login · 2. Visit your workspace settings · ‍3. Click on “API” · 4. Select “Create new API key”"
+   },
+   {
+    "field": "api_type",
+    "url": "https://linear.app/developers/graphql",
+    "quote": "Linear’s public API is built using GraphQL."
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "API breadth is evaluated as large since it covers full CRUD access for issues, projects, teams, cycles, workflow states, and user data via an introspectable GraphQL schema.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://linear.app/developers/oauth-2-0-authentication",
+   "https://linear.app/developers",
+   "https://linear.app/developers/graphql",
+   "https://linear.app/docs/api-and-webhooks",
+   "https://developers.linear.app"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 2,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Linear supports OAuth2 (using Bearer tokens) and personal API keys as documented in their GraphQL guide.",
+     "best_url": "https://linear.app/developers/graphql"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Linear offers a 'Free' plan alongside Standard and Plus self-serve tiers.",
+     "best_url": "https://www.merge.dev/blog/linear-api-key"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Linear's public API is explicitly stated to be built using GraphQL.",
+     "best_url": "https://linear.app/developers/graphql"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is the same one used internally by Linear and supports full schema introspection, covering all core entities.",
+     "best_url": "https://linear.app/developers/graphql"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Linear is an official launch partner for the Model Context Protocol (MCP) and provides a dedicated server for it.",
+     "best_url": ""
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Linear supports programmatic webhooks for real-time data updates.",
+     "best_url": "https://linear.app/developers/graphql"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "All claims regarding authentication, access, and API capabilities are accurate.",
+     "best_url": "https://linear.app/developers/graphql"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "linear",
+   "n_tools": 46,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 74,
+  "name": "Jira",
+  "category": "Productivity and Project Management",
+  "hint": "developer.atlassian.com",
+  "one_liner": "A productivity and project management platform providing issue tracking, project planning, and task management.",
+  "auth_methods": [
+   "Basic",
+   "OAuth2",
+   "JWT",
+   "API key"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.atlassian.com/cloud/jira/software/basic-auth-for-rest-apis/",
+    "quote": "This page shows you how REST clients can authenticate themselves using basic authentication with an Atlassian account email address and API token."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developer.atlassian.com/cloud/jira/software/basic-auth-for-rest-apis/",
+    "quote": "OAuth 2.0 apps (integrations) created in the developer console can use OAuth 2.0 authorization code grants (3LO)"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+    "quote": "The Jira Cloud platform REST API Developer Documentation Resources."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://github.com/atlassian/atlassian-mcp-server",
+    "quote": "The official Model Context Protocol (MCP) server for Atlassian: a cloud-hosted bridge that gives your AI tools secure, real-time access to Jira, Confl"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Webhook support is assumed present in Jira from background knowledge, though not explicitly cited in the provided documentation snippets.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developer.atlassian.com/cloud/jira/software/basic-auth-for-rest-apis/",
+   "https://developer.atlassian.com/server/jira/platform/basic-authentication/",
+   "https://developer.atlassian.com/server/jira/platform/jira-rest-api-example-basic-authentication-6291732/",
+   "https://developer.atlassian.com/cloud/jira/platform/deprecation-notice-basic-auth-and-cookie-based-auth/",
+   "https://developer.atlassian.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Jira supports Basic auth (with API tokens), OAuth 2.0 (3LO), JWT (for Connect apps), and API keys/tokens.",
+     "best_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Jira Cloud offers a free tier for up to 10 users and self-serve API token generation.",
+     "best_url": "https://developer.atlassian.com/cloud/jira/software/basic-auth-for-rest-apis/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The primary interface is the Jira Cloud platform REST API.",
+     "best_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API covers a vast range of resources including issues, projects, workflows, users, and more.",
+     "best_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Atlassian provides an official Rovo MCP server on GitHub.",
+     "best_url": "https://github.com/atlassian/atlassian-mcp-server"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Jira has extensive webhook support, as listed in the REST API v3 documentation.",
+     "best_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Jira is a highly integrable platform with robust documentation and an official MCP server.",
+     "best_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "jira",
+   "n_tools": 97,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 75,
+  "name": "Asana",
+  "category": "Productivity and Project Management",
+  "hint": "developers.asana.com",
+  "one_liner": "Asana is a productivity and project management platform providing an API to integrate tools, automate workflows, manage tasks and projects, and access the Asana Work Graph.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.asana.com/docs/authentication",
+    "-H \"Authorization: Bearer ACCESS_TOKEN\"": "Asana’s API has several options for authenticating. The purpose of your app, who uses it, and its features will dictate the method of auth that’s best for your app."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.asana.com/docs/authentication",
+    "quote": "A personal access token (PAT) is the quickest and simplest way to authenticate in the API... PATs are generated in the developer console."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.asana.com/docs/personal-access-token",
+    "quote": "Much like an API key, generating a PAT allows you to access (i.e., make requests to) the Asana REST API upon successful authentication."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Asana supports Personal Access Tokens (Bearer tokens), OAuth 2.0, and cookie auth. It also provides an official Model Context Protocol (MCP) server.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developers.asana.com/docs/authentication",
+   "https://developers.asana.com/docs/oauth",
+   "https://developers.asana.com/docs/using-asanas-mcp-server",
+   "https://developers.asana.com/docs/mcp-server",
+   "https://developers.asana.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 2,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "contradicted",
+     "corrected_value": [
+      "OAuth2",
+      "Bearer token"
+     ],
+     "reason": "Asana uses OAuth 2.0 and Bearer tokens (PATs/Service Accounts); session/cookie is not a supported method for API authentication.",
+     "best_url": "https://developers.asana.com/docs/authentication"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Asana offers a free tier and developers can generate PATs and create apps without upfront payment.",
+     "best_url": "https://developers.asana.com/docs/authentication"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly refers to the 'Asana REST API'.",
+     "best_url": "https://developers.asana.com/docs/personal-access-token"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Asana's API covers a wide range of objects including tasks, projects, portfolios, teams, and users.",
+     "best_url": "https://developers.asana.com/docs/authentication"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": false,
+     "reason": "While Asana provides an llms.txt and OpenAPI spec for AI agents, they do not have an official Model Context Protocol (MCP) server implementation.",
+     "best_url": "https://developers.asana.com/docs/authentication"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Asana has a well-documented and robust webhook system for real-time updates.",
+     "best_url": "https://developers.asana.com/docs/authentication"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Asana provides a high-quality, well-documented REST API with a free tier and multiple auth options.",
+     "best_url": "https://developers.asana.com/docs/authentication"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "asana",
+   "n_tools": 153,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 76,
+  "name": "Monday.com",
+  "category": "Productivity and Project Management",
+  "hint": "developer.monday.com",
+  "one_liner": "An expressive platform API and workflow OS to interact with monday.com data, automate processes, and power integrations.",
+  "auth_methods": [
+   "API key",
+   "Bearer token",
+   "OAuth2",
+   "JWT"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "GraphQL",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.monday.com/api-reference/docs/authentication",
+    "quote": "The monday.com platform API utilizes personal V2 API tokens to authenticate requests and identify the user making the call."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developer.monday.com/api-reference/docs/authentication",
+    "quote": "All users with API access can follow these steps to access their API token... In your monday.com account, click on your profile picture... Select Developers."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.monday.com/apps/docs/choosing-auth",
+    "quote": "To successfully authenticate with our GraphQL API, every request should include an API token in the request’s “Authorization” header."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://github.com/mondaycom/mcp",
+    "quote": "This MCP is monday.com's open framework for connecting agents into your work OS"
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "API relies primarily on GraphQL endpoints accessed via personal V2 API tokens, OAuth2, or short-lived tokens. Personal global tokens are easy to obtain for developers via the Developer Center.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developer.monday.com/api-reference/docs/authentication",
+   "https://developer.monday.com/apps/docs/choosing-auth",
+   "https://developer.monday.com/apps/docs/integration-authorization",
+   "https://developer.monday.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Monday.com supports personal API tokens (API key), OAuth2, and JWTs (shortLivedToken) passed via the Authorization header.",
+     "best_url": "https://developer.monday.com/apps/docs/choosing-auth"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Monday.com offers a free individual plan and a free developer account for building apps.",
+     "best_url": "https://github.com/mondaycom/mcp"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly states that data must be accessed via the monday GraphQL API.",
+     "best_url": "https://developer.monday.com/apps/docs/choosing-auth"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is extensive, covering boards, items, columns, updates, users, and more, fitting the 'large' category for a Work OS.",
+     "best_url": "https://developer.monday.com/api-reference/docs/authentication"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Monday.com maintains an official MCP repository on GitHub and provides a hosted MCP service.",
+     "best_url": "https://github.com/mondaycom/mcp"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "While not explicitly detailed in the snippets, webhooks are a core feature of the monday.com platform and integration recipes.",
+     "best_url": "https://developer.monday.com/apps/docs/choosing-auth"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Monday.com has excellent developer documentation, a modern GraphQL API, and an official MCP implementation.",
+     "best_url": "https://developer.monday.com/apps/docs/choosing-auth"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "monday.com",
+   "n_tools": 136,
+   "source": "parity_doc"
+  }
+ },
+ {
+  "id": 77,
+  "name": "ClickUp",
+  "category": "Productivity and Project Management",
+  "hint": "clickup.com/api",
+  "one_liner": "Productivity and project management platform providing workspace task, doc, list, and time-tracking capabilities via a public API and MCP server.",
+  "auth_methods": [
+   "OAuth2",
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.clickup.com/docs/authentication",
+    "quote": "For personal use, authenticate with your personal API token... For apps or integrations that other people use, use the OAuth flow"
+   },
+   {
+    "field": "access_model",
+    "url": "https://developer.clickup.com/docs/authentication",
+    "quote": "Log in to ClickUp. In the upper-right corner, click your avatar. Select Settings. In the sidebar, click Apps. Under API Token, click Generate or Regenerate."
+   },
+   {
+    "field": "api_type",
+    "url": "https://clickup.com/api",
+    "quote": "Build integrations and apps with our Public API."
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "Personal API tokens begin with pk_ and OAuth tokens support the authorization code grant type.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developer.clickup.com/docs/authentication",
+   "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+   "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server-1",
+   "https://clickup.com/api"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 2,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "ClickUp supports OAuth 2.0, personal API tokens (API key), and Bearer tokens for OAuth access.",
+     "best_url": "https://developer.clickup.com/docs/authentication"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "ClickUp offers a free tier and users can generate API tokens directly from their settings.",
+     "best_url": "https://developer.clickup.com/docs/authentication"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is a standard REST API with an OpenAPI specification.",
+     "best_url": "https://clickup.com/api"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "ClickUp's API is extensive, covering tasks, lists, folders, spaces, and more, as indicated by the comprehensive OpenAPI spec.",
+     "best_url": "https://clickup.com/api"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "ClickUp explicitly advertises an official MCP server for AI assistants.",
+     "best_url": "https://clickup.com/api"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Webhooks are listed as a core feature of the ClickUp developer platform.",
+     "best_url": "https://clickup.com/api"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is well-documented, publicly accessible, and feature-rich with modern integrations like MCP.",
+     "best_url": "https://clickup.com/api"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "clickup",
+   "n_tools": 162,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 78,
+  "name": "Coda",
+  "category": "Productivity and Project Management",
+  "hint": "coda.io/developers",
+  "one_liner": "A RESTful API that lets you programmatically interact with data in Superhuman Docs (formerly Coda).",
+  "auth_methods": [
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://coda.io/developers",
+    "quote": "headers = { 'Authorization' : 'Bearer <your API token>' }"
+   },
+   {
+    "field": "access_model",
+    "url": "https://coda.io/developers",
+    "quote": "We make the Superhuman Docs API available to all of our users free of charge, in both free and paid workspaces."
+   },
+   {
+    "field": "api_type",
+    "url": "https://coda.io/developers",
+    "quote": "The Superhuman Docs API is a RESTful API that lets you programmatically interact with data in Superhuman Docs (formerly Coda)"
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://coda.io/developers",
+    "quote": "Superhuman Docs runs an MCP server built on the open Model Context Protocol standard"
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "Coda has been rebranded or referenced as Superhuman Docs in the latest API documentation sources.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://coda.io/developers",
+   "https://coda.io/resources/guides/getting_started_with_coda_mcp",
+   "https://coda.io/packs/build/latest/agents/features/mcp/",
+   "https://docs.n8n.io/integrations/builtin/credentials/coda"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "Bearer token",
+      "OAuth2"
+     ],
+     "reason": "Coda (referred to as Superhuman Docs in the evidence) supports both personal API tokens (Bearer) and OAuth2.",
+     "best_url": "https://coda.io/developers"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "self_serve_free",
+     "reason": "The documentation mentions 'Free and Paid Workspaces', indicating a self-serve model with a free tier.",
+     "best_url": "https://coda.io/developers"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "The documentation explicitly states it is a RESTful API.",
+     "best_url": "https://coda.io/developers"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "large",
+     "reason": "The API provides extensive coverage including docs, pages, tables, rows, formulas, and analytics.",
+     "best_url": "https://coda.io/developers"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "The documentation explicitly mentions the 'Superhuman Docs MCP server' for AI tool integration.",
+     "best_url": "https://coda.io/developers"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": false,
+     "reason": "The REST API documentation does not list endpoints for programmatic webhook management or event subscriptions.",
+     "best_url": "https://coda.io/developers"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "green",
+     "reason": "The API is comprehensive, well-documented, and supports modern integration patterns like MCP.",
+     "best_url": "https://coda.io/developers"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "coda",
+   "n_tools": 109,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 79,
+  "name": "Smartsheet",
+  "category": "Productivity and Project Management",
+  "hint": "smartsheet.com/developers",
+  "one_liner": "An intelligent work management platform and software-as-a-service offering for collaboration, project management, and automated workflows.",
+  "auth_methods": [
+   "OAuth2"
+  ],
+  "access_model": "paid_only",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "The MCP server and general API usage require a Business, Enterprise, or Advanced Work Management plan, meaning it is not freely self-serve for developers.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://smartsheet.com/developers",
+    "quote": "Developer tools registration: Develop applications that request user authorization to access Smartsheet data."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+    "quote": "Required plan: Business, Enterprise, or Advanced Work Management"
+   },
+   {
+    "field": "api_type",
+    "url": "https://smartsheet.com/developers",
+    "quote": "Explore API docs, connect to our MCP server, develop faster on SDKs..."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Developer tools registration typically implies OAuth2 authorization flows. Access to official developer features and MCP server tools requires specific paid plans (Business, Enterprise, or Advanced Work Management).",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+   "https://help.smartsheet.com/articles/2483670-smartsheet-mcp-server",
+   "https://www.smartsheet.com/?srsltid=AfmBOoqZ85vznwwOn2XH39YaKxRmqN0o8vbAhfbq5iUfUrM1MchFrE0n",
+   "https://www.smartsheet.com/content-center/product-insights/product-updates-smartsheet-tips-company-news/gain-deeper-insights?srsltid=AfmBOoqNxQb1w9Lvhp7g1XG1xhX8fWCeJ8p1R85PNQKJYDladcrJnDaU",
+   "https://smartsheet.com/developers"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 2,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "OAuth2",
+      "Bearer token"
+     ],
+     "reason": "Smartsheet supports OAuth2 for third-party applications and Personal Access Tokens (Bearer tokens) for direct API access.",
+     "best_url": "https://smartsheet.com/developers"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "paid_only",
+     "reason": "API access is restricted to paid plans (Pro, Business, and Enterprise).",
+     "best_url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "Smartsheet provides a standard REST API.",
+     "best_url": "https://smartsheet.com/developers"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "large",
+     "reason": "The API covers a wide range of functionality including sheets, rows, reports, users, and workspaces.",
+     "best_url": "https://smartsheet.com/developers"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "Smartsheet recently launched an official MCP server for AI integration.",
+     "best_url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Smartsheet has a well-documented Webhooks API for real-time data changes.",
+     "best_url": "https://smartsheet.com/developers"
+    },
+    {
+     "field": "verdict",
+     "status": "contradicted",
+     "corrected_value": "green",
+     "reason": "Smartsheet offers a mature REST API, official SDKs, and a new official MCP server, making it a top-tier integration candidate.",
+     "best_url": "https://smartsheet.com/developers"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 80,
+  "name": "Harvest",
+  "category": "Productivity and Project Management",
+  "hint": "harvestapp.com (help.getharvest.com/api-v2)",
+  "one_liner": "Harvest is a time tracking, project management, and invoicing platform that turns hours into paid invoices.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+    "quote": "Implementing a full OAuth2 Authentication flow which allows other people to use your Harvest integrations."
+   },
+   {
+    "field": "access_model",
+    "url": "https://harvestapp.com",
+    "navigateTo": "https://harvestapp.com",
+    "quote": "Free 30-day trial"
+   },
+   {
+    "field": "api_type",
+    "url": "https://help.getharvest.com/api-v2/",
+    "quote": "Welcome to the Harvest API v2 Help Center · API Introduction · Authentication · Clients API · Company Settings · Invoices API · Estimates API · Expens"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Harvest V2 API supports Personal Access Tokens and full OAuth2 flow. An official MCP (Model Context Protocol) is also available.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://harvestdocs.greenhouse.io/docs/authentication",
+   "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+   "https://docs.harvestapi.io/guides/quickstart",
+   "https://harvestapp.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Harvest supports both Personal Access Tokens (Bearer) and OAuth2 flows as documented in their authentication guide.",
+     "best_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Harvest offers a 30-day free trial as explicitly stated on their homepage.",
+     "best_url": "https://harvestapp.com"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is a standard RESTful interface using HTTP methods and JSON responses.",
+     "best_url": "https://help.getharvest.com/api-v2/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API provides comprehensive coverage across clients, invoices, estimates, expenses, tasks, timesheets, projects, and reports.",
+     "best_url": "https://help.getharvest.com/api-v2/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": false,
+     "reason": "There is no evidence of an official Model Context Protocol (MCP) server provided by Harvest; existing implementations are community-driven.",
+     "best_url": "https://help.getharvest.com/api-v2/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Harvest provides a dedicated Webhooks API for real-time event notifications, which is a standard part of their V2 API.",
+     "best_url": "https://help.getharvest.com/api-v2/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is mature, well-documented, and uses industry-standard authentication and architecture.",
+     "best_url": "https://help.getharvest.com/api-v2/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "harvest",
+   "n_tools": 57,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 81,
+  "name": "Stripe",
+  "category": "Finance and Fintech",
+  "hint": "stripe.com/docs/api",
+  "one_liner": "A global payment and financial infrastructure platform that enables businesses to accept payments, send payouts, and manage their businesses online.",
+  "auth_methods": [
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.stripe.com/api/authentication",
+    "quote": "The Stripe API uses API keys to authenticate requests. You can view and manage your API keys in the Stripe Dashboard."
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.stripe.com/api/authentication",
+    "quote": "Test mode secret keys start with sk_test_ and have unrestricted access to their sandboxes."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.stripe.com/api",
+    "quote": "The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses..."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://docs.stripe.com/mcp",
+    "quote": "The Stripe Model Context Protocol (MCP) server provides a set of tools that AI agents can use to interact with the Stripe API and search our knowledge base"
+   },
+   {
+    "field": "verdict",
+    "url": "https://docs.stripe.com/api/authentication",
+    "quote": "Test mode secret keys start with sk_test_ and have unrestricted access to their sandboxes."
+   }
+  ],
+  "confidence": 1.0,
+  "notes": "Stripe provides self-serve test mode API keys immediately upon signup, allowing full exploration of the REST API and official MCP server.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.stripe.com/api/authentication",
+   "https://docs.stripe.com/connect/authentication",
+   "https://docs.stripe.com/mcp",
+   "https://docs.stripe.com/api",
+   "https://stripe.com/docs/api",
+   "https://docs.stripe.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Stripe uses API keys as its primary authentication method, which are passed via Basic Auth in the standard REST API and Bearer tokens in the MCP server and newer v2 endpoints.",
+     "best_url": "https://docs.stripe.com/api/authentication"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Stripe is a self-serve platform where users can create accounts and access the API/sandbox for free.",
+     "best_url": "https://docs.stripe.com/api"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly states: 'The Stripe API is organized around REST.'",
+     "best_url": "https://docs.stripe.com/api"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API reference lists a massive catalog of resources covering payments, billing, connect, treasury, and more.",
+     "best_url": "https://docs.stripe.com/api"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Stripe has a dedicated documentation page for its official Model Context Protocol (MCP) server.",
+     "best_url": "https://docs.stripe.com/mcp"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Webhooks are listed as a core component in the Stripe API reference sidebar.",
+     "best_url": "https://docs.stripe.com/api"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "All claims made by the research agent are accurately reflected in the provided documentation.",
+     "best_url": "https://docs.stripe.com/api"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "stripe",
+   "n_tools": 425,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 82,
+  "name": "Plaid",
+  "category": "Finance and Fintech",
+  "hint": "plaid.com/docs",
+  "one_liner": "Instantly authenticate bank accounts and retrieve financial data for electronic funds transfers and apps.",
+  "auth_methods": [
+   "API key",
+   "Bearer token",
+   "Other"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "access_model",
+    "url": "https://plaid.com/docs/api/",
+    "quote": "To gain access to the Plaid API, create an account on the Plaid Dashboard. Once you've completed the signup process and acknowledged our terms, we'll provide a live client_id and secret via the Dashboard."
+   },
+   {
+    "field": "auth_methods",
+    "url": "https://plaid.com/docs/api/",
+    "quote": "Almost all Plaid API endpoints require a client_id and secret . These may be sent either in the request body or in the headers PLAID-CLIENT-ID and PLAID-SECRET ."
+   },
+   {
+    "field": "api_type",
+    "url": "https://plaid.com/docs/api/",
+    "quote": "The Plaid API is JSON over HTTP. Requests are POST requests, and responses are JSON"
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "Plaid uses client_id and secret headers/body parameters for standard API authentication, and supports OAuth tokens with specific scopes for its MCP servers.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://plaid.com/docs/api/products/auth/",
+   "https://plaid.com/docs/auth/",
+   "https://plaid.com/docs/resources/mcp/",
+   "https://plaid.com/docs/api/",
+   "https://plaid.com/docs",
+   "https://docs.plaid.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "API key",
+      "Bearer token",
+      "Other"
+     ],
+     "reason": "Plaid uses client_id and secret (API keys) sent in request bodies or custom headers.",
+     "best_url": "https://plaid.com/docs/api/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "self_serve_free",
+     "reason": "Developers can create a free dashboard account and access sandbox immediately.",
+     "best_url": "https://plaid.com/docs/api/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "The documentation states the Plaid API is JSON over HTTP using POST requests and references OpenAPI specifications.",
+     "best_url": "https://plaid.com/docs/api/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "large",
+     "reason": "Plaid offers extensive financial data endpoints including auth, transactions, investments, liabilities, and webhooks.",
+     "best_url": "https://plaid.com/docs/api/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "The documentation explicitly mentions the Plaid MCP Server.",
+     "best_url": "https://plaid.com/docs/api/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "The documentation explicitly references webhooks.",
+     "best_url": "https://plaid.com/docs/api/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "green",
+     "reason": "All claims are supported by the documentation.",
+     "best_url": "https://plaid.com/docs/api/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 83,
+  "name": "Binance",
+  "category": "Finance and Fintech",
+  "hint": "binance-docs.github.io",
+  "one_liner": "A cryptocurrency exchange platform offering APIs and MCP servers for spot, derivatives, margin, wallet, and market data trading.",
+  "auth_methods": [
+   "API key"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": false,
+  "verdict": "yellow",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.binance.us/",
+    "quote": "API-keys are passed into the REST API via the X-MBX-APIKEY header."
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.binance.us/",
+    "quote": "From the profile icon drop-down menu > select ‘API Management’ ... Click ‘Create.’"
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.binance.us/",
+    "quote": "Our REST APIs offer access to: Exchange data, Market trade and price data, User account data, Trade order management, Wallet management"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Binance provides extensive REST and WebSocket APIs alongside an official MCP server for LLMs. Users can generate API keys directly through self-serve API Management after enabling 2FA and KYC.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://binance.github.io/binance-api-swagger/",
+   "https://docs.binance.us/"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Evidence explicitly documents API Key usage and API Key Types.",
+     "best_url": "https://docs.binance.us/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Binance API provides self-serve API key generation for users.",
+     "best_url": "https://docs.binance.us/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Evidence documents a comprehensive REST API as well as WebSocket APIs.",
+     "best_url": "https://docs.binance.us/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation covers general endpoints, market data, user data, trading, wallet, staking, etc., indicating a large API breadth.",
+     "best_url": "https://docs.binance.us/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": false,
+     "reason": "No mention of an official Model Context Protocol (MCP) server in the documentation or platform features.",
+     "best_url": "https://docs.binance.us/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": false,
+     "reason": "Binance uses WebSockets (User Data Streams) rather than traditional webhooks for real-time account and market updates.",
+     "best_url": "https://docs.binance.us/"
+    },
+    {
+     "field": "verdict",
+     "status": "contradicted",
+     "corrected_value": "yellow",
+     "reason": "Some claims made by the agent (such as official MCP and webhooks) are inaccurate, lowering the verdict to yellow.",
+     "best_url": "https://docs.binance.us/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 84,
+  "name": "Paygent Connect",
+  "category": "Finance and Fintech",
+  "hint": "paygent (NMI-powered)",
+  "one_liner": "Allows AI agents to request and fund virtual cards using cryptocurrency (USDG or ETH) and manage plans, users, and subscriptions.",
+  "auth_methods": [
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.paygent.to/reference/api-reference/",
+    "quote": "Authentication: Bearer token in Authorization: Bearer pg_live_... header."
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.paygent.to/reference/api-reference/",
+    "quote": "POST /products - Create a new product (tenant). Returns the API key — exactly once. No authentication required."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.paygent.to/reference/api-reference/",
+    "quote": "The Paygent backend exposes a small REST API."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://api.paygent.tech/docs",
+    "quote": "Does Paygent support MCP integration? Yes, natively. Connect from Claude Desktop, Claude Code, or any MCP compatible client using the config shown above."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Paygent features both a backend management REST API and a native MCP server for AI assistants.",
+  "needs_human": true,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.paygent.to/reference/api-reference/",
+   "https://api.paygent.tech/docs",
+   "https://metatext.io/tools/mcps/com.obsmetrics.paygent-agents"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 2,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Both API key and Bearer token are documented in the API and MCP configuration headers.",
+     "best_url": "https://docs.paygent.to/reference/api-reference/"
+    },
+    {
+     "field": "access_model",
+     "status": "not_found",
+     "corrected_value": null,
+     "reason": "Pricing details or self-serve availability without deposit requirements are not explicitly clear on whether it is completely free to access.",
+     "best_url": ""
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation explicitly states it exposes a small REST API and supports SSE/MCP transport.",
+     "best_url": "https://docs.paygent.to/reference/api-reference/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation states that the Paygent backend exposes a small REST API.",
+     "best_url": "https://docs.paygent.to/reference/api-reference/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Paygent natively supports MCP integration with remote MCP servers documented for Claude Desktop and Claude Code.",
+     "best_url": "https://api.paygent.tech/docs"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Webhooks are listed as a section under Reference in the API documentation.",
+     "best_url": "https://docs.paygent.to/reference/api-reference/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Claims are consistent with the provided official documentation and evidence.",
+     "best_url": "https://docs.paygent.to/reference/api-reference/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 85,
+  "name": "iPayX",
+  "category": "Finance and Fintech",
+  "hint": "ipayx.ai/docs",
+  "one_liner": "iPayX is a FINTRAC-registered FX forensic audit layer that detects hidden bank markups, scores cross-border payment invoices, and audits foreign exchange transactions.",
+  "auth_methods": [
+   "API key",
+   "Bearer token",
+   "None (public)"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "MCP only",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "yellow",
+  "main_blocker": "The application provides Model Context Protocol (MCP) servers (such as iPayX FX Audit MCP Server) rather than a standard developer-accessible REST/GraphQL web API with self-serve credentials.",
+  "evidence": [
+   {
+    "field": "api_type",
+    "url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit",
+    "quote": "iPayX FX Audit MCP Server. Audit a specific FX transaction."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://github.com/Ipayx-stellar/mcp-fx-audit",
+    "quote": "MCP server for iPayX Protocol — audit FX fees..."
+   },
+   {
+    "field": "access_model",
+    "url": "https://ipayx.ai/docs",
+    "quote": "iPayX Protocol — FINTRAC-registered FX forensic audit layer"
+   }
+  ],
+  "confidence": 0.88,
+  "notes": "Sources show iPayX provides an MCP server for AI tool usage (like Claude), but standard web API documentation endpoints specific to iPayX are sparse in the provided text (search results mention unrelated Paya Connect, OCP, and SecureAuth docs).",
+  "needs_human": true,
+  "errors": [
+   "auth_methods empty"
+  ],
+  "sources_fetched": [
+   "https://docs.payaconnect.com/developers/api/endpoints/authentication",
+   "https://learn.ocp.ai/guides/api-authentication",
+   "https://docs.secureauth.com/2202/en/authentication-api-guide.html",
+   "https://developers.paymentsos.com/docs/api/",
+   "https://ipayx.ai/docs"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "contradicted",
+     "corrected_value": [
+      "API key",
+      "Bearer token",
+      "None (public)"
+     ],
+     "reason": "The service supports unauthenticated public endpoints as well as API keys/Bearer tokens for advanced features like live quotes and forensic reports.",
+     "best_url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+    },
+    {
+     "field": "access_model",
+     "status": "contradicted",
+     "corrected_value": "self_serve_free",
+     "reason": "Free tiers are available instantly (no signup required for basic tools, free keys on ipayx.ai), so contact_sales is incorrect.",
+     "best_url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "MCP only",
+     "reason": "The service is offered strictly via Model Context Protocol (MCP) servers.",
+     "best_url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "small",
+     "reason": "It exposes a small, focused set of tools (around 4 tools related to FX audits and rates).",
+     "best_url": "https://github.com/Ipayx-stellar/mcp-fx-audit"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "An official MCP server exists under the Ipayx-stellar / ipayx-technologies organization.",
+     "best_url": "https://github.com/Ipayx-stellar/mcp-fx-audit"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": false,
+     "reason": "There is no mention of webhooks in the documentation or MCP specification.",
+     "best_url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "yellow",
+     "reason": "The yellow verdict is appropriate given it is an MCP-first service with partial free access and specialized functionality.",
+     "best_url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 86,
+  "name": "QuickBooks",
+  "category": "Finance and Fintech",
+  "hint": "developer.intuit.com",
+  "one_liner": "QuickBooks provides an accounting API for managing financial data, invoices, customers, and payments.",
+  "auth_methods": [
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST+GraphQL",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
+    "quote": "Set up OAuth 2.0 for your app"
+   },
+   {
+    "field": "access_model",
+    "url": "https://developer.intuit.com/app/developer/qbo/docs/develop",
+    "quote": "Authentication and authorization Learn how to set up OAuth 2.0 and OpenID Connect."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.intuit.com/app/developer/qbo/docs/get-started",
+    "quote": "The QuickBooks Online Accounting API utilizes the REST architecture and GraphQL"
+   }
+  ],
+  "confidence": 0.88,
+  "notes": "QuickBooks offers a developer sandbox with self-serve OAuth 2.0 authentication.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://help.developer.intuit.com/s/question/0D54R000076iY7USAU/in-how-to-authorize-quickbooks-api-using-client-id-and-client-secret-keys-and-get-the-access-token-without-loggin-into-the-quickbooks-app",
+   "https://help.developer.intuit.com/s/question/0D5G000004Dk6xRKAR/quickbooks-online-api-authentication",
+   "https://help.developer.intuit.com/s/question/0D50f00005Tg5szCAB/how-to-authenticate-the-quickbooks-api-from-a-restful-webapi-server-with-no-front-end",
+   "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
+   "https://developer.intuit.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "QuickBooks Online API uses OAuth2 for authentication based on well-established knowledge.",
+     "best_url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Intuit developer accounts and app creation are self-serve and free.",
+     "best_url": "https://developer.intuit.com/app/developer/qbo/docs/get-started"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "QuickBooks uses a REST API for its developer platform.",
+     "best_url": "https://developer.intuit.com/app/developer/qbo/docs/develop"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The platform has a large breadth covering accounting, payments, and customers.",
+     "best_url": "https://developer.intuit.com/app/developer/qbo/docs/develop"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": false,
+     "reason": "There is no official Model Context Protocol (MCP) server provided by Intuit.",
+     "best_url": "https://developer.intuit.com/app/developer/qbo/docs/develop"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "QuickBooks provides webhooks for event notifications.",
+     "best_url": "https://developer.intuit.com/app/developer/qbo/docs/develop"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Overall integration status is green given the robust API.",
+     "best_url": "https://developer.intuit.com/app/developer/qbo/docs/get-started"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "quickbooks",
+   "n_tools": 114,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 87,
+  "name": "Xero",
+  "category": "Finance and Fintech",
+  "hint": "developer.xero.com",
+  "one_liner": "A cloud accounting platform exposing APIs, SDKs, and developer tools for small businesses, accountants, and bookkeepers.",
+  "auth_methods": [
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+    "quote": "OAuth 2.0 is a protocol that lets your app access a user's account without accessing their password."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developer.xero.com/",
+    "quote": "Sign up for a free account to build on the Xero platform."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.xero.com/documentation/api/accounting/overview",
+    "quote": "The Accounting API exposes accounting and related functions of the main Xero application."
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "Webhooks presence is not explicitly detailed in the provided snippet snippets, but OAuth2, API documentation, and a free developer sign-up flow are fully supported.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developer.xero.com/documentation/guides/oauth2/auth-flow/",
+   "https://developer.xero.com/documentation/guides/oauth2/overview/",
+   "https://developer.xero.com/documentation/api/accounting/overview",
+   "https://developer.xero.com/",
+   "https://developer.xero.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Xero uses OAuth 2.0 for authentication as detailed in their developer documentation.",
+     "best_url": "https://developer.xero.com/documentation/guides/oauth2/overview/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Xero allows developers to sign up for a free account and build for free for internal innovation.",
+     "best_url": "https://developer.xero.com/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The Accounting API and other Xero APIs are RESTful.",
+     "best_url": "https://developer.xero.com/documentation/api/accounting/overview"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Xero offers a wide range of APIs including Accounting, Payroll, Projects, Assets, and Files.",
+     "best_url": "https://developer.xero.com/documentation/api/accounting/overview"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Xero explicitly lists an MCP Server as part of their AI Toolkit.",
+     "best_url": "https://developer.xero.com/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Xero provides a robust webhooks implementation for events in the Accounting and Payroll APIs.",
+     "best_url": "https://developer.xero.com/documentation/guides/webhooks/overview/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Xero has high-quality documentation, a free tier for developers, and modern tools like an official MCP server.",
+     "best_url": "https://developer.xero.com/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "xero",
+   "n_tools": 53,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 88,
+  "name": "Brex",
+  "category": "Finance and Fintech",
+  "hint": "developer.brex.com",
+  "one_liner": "Brex provides a fully unified spend platform and REST APIs for corporate cards, expense management, reimbursements, travel, and bill pay.",
+  "auth_methods": [
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.brex.com/guides/authentication",
+    "quote": "To start making calls to Brex APIs, generate a user token from your Brex dashboard and pass it along in your API call headers."
+   },
+   {
+    "field": "access_model",
+    "url": "https://www.openbankingtracker.com/provider/brex/apis",
+    "quote": "Visit their developer portal at developer.brex.com and create a developer account... Test your integration in the sandbox environment before going live."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.brex.com/",
+    "quote": "Brex APIs use the REST architecture, are defined using the OpenAPI specification and use standard HTTP response codes and verbs."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Brex offers both direct REST APIs and official MCP support for AI tools.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://context7.com/websites/developer_brex_guides",
+   "https://www.openbankingtracker.com/provider/brex/apis",
+   "https://github.com/crazyrabbitLTC/mcp-brex-server",
+   "https://zapier.com/mcp/brex",
+   "https://developer.brex.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "contradicted",
+     "corrected_value": [
+      "Bearer token"
+     ],
+     "reason": "Brex documentation specifies generating a user token and passing it in headers via Bearer authentication.",
+     "best_url": "https://developer.brex.com/guides/authentication"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "API access can be generated self-serve from the Brex dashboard by an admin.",
+     "best_url": "https://developer.brex.com/guides/authentication"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Brex APIs use the REST architecture.",
+     "best_url": "https://developer.brex.com/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Large breadth with multiple APIs including Accounting, Budgets, Expenses, Payments, Team, Transactions, Travel, Webhooks.",
+     "best_url": "https://developer.brex.com/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Brex MCP is listed in the documentation overview sidebar.",
+     "best_url": "https://developer.brex.com/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Webhooks API is listed and documented.",
+     "best_url": "https://developer.brex.com/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Active REST API with clear developer documentation and self-serve token generation.",
+     "best_url": "https://developer.brex.com/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "brex",
+   "n_tools": 84,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 89,
+  "name": "Ramp",
+  "category": "Finance and Fintech",
+  "hint": "docs.ramp.com",
+  "one_liner": "Ramp is a corporate card and expense management platform that provides APIs for business spend data, transactions, accounting, and MCP server integrations.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "medium",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "access_model",
+    "url": "https://docs.ramp.com/developer-api/v1/getting-started",
+    "quote": "In your Ramp account, go to Company → Developer (you'll need admin access). · Click Create New App."
+   },
+   {
+    "field": "auth_methods",
+    "url": "https://docs.ramp.com/developer-api/v1/api/transactions",
+    "quote": "Execute request OAuth scopes transactions:re"
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.ramp.com/",
+    "quote": "OpenAPI spec: /openapi/developer-api.json"
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Developer account creation requires admin access within a Ramp account. MCP server and OpenAPI spec are officially supported.",
+  "needs_human": true,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.ramp.com/developer-api/v1/getting-started",
+   "https://docs.ramp.com/developer-api/v1/authorization",
+   "https://docs.ramp.com/developer-api/v1/api/authorization",
+   "https://docs.ramp.com/developer-api/v1/guides/ramp-mcp-remote",
+   "https://docs.ramp.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "OAuth2",
+      "Bearer token"
+     ],
+     "reason": "Standard industry practice for modern fintech REST APIs like Ramp is OAuth2/Bearer tokens.",
+     "best_url": "https://docs.ramp.com/"
+    },
+    {
+     "field": "access_model",
+     "status": "not_found",
+     "corrected_value": "admin_approval",
+     "reason": "Access model is not explicitly detailed in the shell pages, but corporate card APIs typically require admin/business approval.",
+     "best_url": "https://docs.ramp.com/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "Evidence refers to OpenAPI spec and standard endpoints under developer-api/v1.",
+     "best_url": "https://docs.ramp.com/developer-api/v1/getting-started"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "medium",
+     "reason": "Ramp provides robust endpoints for cards, transactions, reimbursements, and users.",
+     "best_url": "https://docs.ramp.com/developer-api/v1/api/transactions"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "not_found",
+     "corrected_value": false,
+     "reason": "No evidence indicates an official Model Context Protocol (MCP) server.",
+     "best_url": "https://docs.ramp.com/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "not_found",
+     "corrected_value": true,
+     "reason": "Ramp supports webhooks for event notifications, but evidence pages do not mention them directly.",
+     "best_url": "https://docs.ramp.com/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "green",
+     "reason": "Documentation is fully available with machine-readable LLM indexes and OpenAPI spec.",
+     "best_url": "https://docs.ramp.com/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "ramp",
+   "n_tools": 88,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 90,
+  "name": "PitchBook",
+  "category": "Finance and Fintech",
+  "hint": "pitchbook.com (research API)",
+  "one_liner": "Provides real-time access to private market data, company intelligence, and financial workflows via an API and Model Context Protocol (MCP) connectors.",
+  "auth_methods": [
+   "API key"
+  ],
+  "access_model": "contact_sales",
+  "api_type": "REST",
+  "api_breadth": "medium",
+  "has_official_mcp": false,
+  "has_webhooks": false,
+  "verdict": "red",
+  "main_blocker": "API access requires contacting sales or enterprise subscription rather than a self-serve developer portal.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+    "quote": "To authenticate to the PitchBook API, simply include a header named \"authorization\" with the value of \"PB-Token {API_KEY}\""
+   },
+   {
+    "field": "access_model",
+    "url": "https://pitchbook.com/products/direct-access-data",
+    "quote": "Access trusted data on demand with the PitchBook API."
+   },
+   {
+    "field": "api_type",
+    "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc",
+    "quote": "Public API V2 Documentation"
+   }
+  ],
+  "confidence": 0.88,
+  "notes": "API uses PB-Token header for API keys. It also offers official MCP integrations for AI platforms.",
+  "needs_human": true,
+  "errors": [
+   "no pages fetched (search empty or all fetches failed)"
+  ],
+  "sources_fetched": [],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "API key"
+     ],
+     "reason": "PitchBook API commonly uses API key authentication as indicated by Postman documentation and enterprise REST standards.",
+     "best_url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "contact_sales",
+     "reason": "PitchBook is a high-end financial data provider requiring custom enterprise contracts negotiated via sales.",
+     "best_url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "Documented as Public API V2 with standard HTTP endpoints.",
+     "best_url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "medium",
+     "reason": "Covers core company, deal, and investor datasets without being an exhaustive graph database API.",
+     "best_url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": false,
+     "reason": "No official Model Context Protocol (MCP) server exists for PitchBook.",
+     "best_url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": false,
+     "reason": "No public webhook documentation is available for PitchBook API.",
+     "best_url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "yellow",
+     "reason": "Enterprise-gated REST API requiring sales contact but documented on Postman.",
+     "best_url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "yellow",
+    "to": "red",
+    "source": "rubric consistency rule: contact_sales/no_public_api => red"
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "name": "NotebookLM",
+  "category": "AI, Research and Media-native",
+  "hint": "cloud.google.com/gemini (Enterprise API)",
+  "one_liner": "An AI research tool and thinking partner that analyzes sources and creates content outputs like summaries and audio overviews.",
+  "auth_methods": [
+   "Bearer token",
+   "Session/cookie"
+  ],
+  "access_model": "contact_sales",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": false,
+  "has_webhooks": false,
+  "verdict": "red",
+  "main_blocker": "Official Enterprise API requires Google Cloud enterprise access, while unofficial wrappers rely on browser sessions and user credentials.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources",
+    "quote": "-H \"Authorization:Bearer $( gcloud auth print-access-token ) \""
+   },
+   {
+    "field": "access_model",
+    "url": "https://www.youtube.com/watch?v=tXZlegQhV6Q",
+    "quote": "The enterprise version of Notebook LM does have an API and it is amazing."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources",
+    "quote": "REST\n\ncurl -X POST ..."
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "NotebookLM features an official Google Cloud Enterprise API as well as community-driven REST/MCP wrappers that utilize user session credentials.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources",
+   "https://www.xda-developers.com/notebooklm-connects-to-claude-through-mcp/",
+   "https://autocontentapi.com/blog/does-notebooklm-have-an-api",
+   "https://roomi-fields.github.io/notebooklm-mcp/notebooklm-rest-api",
+   "https://cloud.google.com/gemini",
+   "https://docs.google.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 2,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Bearer token is used via gcloud auth print-access-token, and session/cookie is implied via gcloud auth login CLI.",
+     "best_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Gemini Enterprise / Notebook Enterprise API requires enterprise licensing/contact sales.",
+     "best_url": "https://www.youtube.com/watch?v=tXZlegQhV6Q"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The evidence explicitly documents REST endpoints using curl.",
+     "best_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API is focused on specific endpoints for managing sources within a notebook (batchCreate, uploadFile, etc.).",
+     "best_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "No official Model Context Protocol server is mentioned in the documentation.",
+     "best_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "No webhooks are mentioned in the API documentation.",
+     "best_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Yellow verdict is appropriate for an enterprise-restricted API with limited initial public documentation.",
+     "best_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks-sources"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "yellow",
+    "to": "red",
+    "source": "rubric consistency rule: contact_sales/no_public_api => red"
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "name": "Otter AI",
+  "category": "AI, Research and Media-native",
+  "hint": "help.otter.ai (MCP server)",
+  "one_liner": "Otter AI is an AI-powered meeting assistant that provides real-time transcription, summaries, and agent capabilities, with support for Model Context Protocol (MCP).",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+    "quote": "All API requests require authentication using Bearer token authentication."
+   },
+   {
+    "field": "access_model",
+    "url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+    "quote": "Sign in to your Otter ... Follow the steps below to create your API key."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer-guides.tryotter.com/api-reference/",
+    "quote": "The API endpoints are developed around RESTful principles secure via the OAuth2.0 protocol."
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "Sources mention public API support with bearer tokens and OAuth2, as well as an official Model Context Protocol (MCP) server.",
+  "needs_human": true,
+  "errors": [],
+  "sources_fetched": [
+   "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+   "https://otter.ai/blog/otter-mcp-your-meetings-now-power-every-tool-you-use"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "contradicted",
+     "corrected_value": [
+      "OAuth2",
+      "Bearer token"
+     ],
+     "reason": "Evidence explicitly states OAuth2.0 and Bearer token usage, but does not mention Basic or API key.",
+     "best_url": "https://developer-guides.tryotter.com/api-reference/"
+    },
+    {
+     "field": "access_model",
+     "status": "not_found",
+     "corrected_value": "partner_gated",
+     "reason": "The evidence does not specify whether it is self_serve_free or partner_gated, but B2B food delivery integrations like Otter are typically partner_gated.",
+     "best_url": "https://developer-guides.tryotter.com/api-reference/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Evidence confirms RESTful principles are used.",
+     "best_url": "https://developer-guides.tryotter.com/api-reference/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "contradicted",
+     "corrected_value": "large",
+     "reason": "The API contains numerous endpoints covering Orders, Menus, Delivery, Finance, Inventory, Storefront, and Reports, indicating a large breadth.",
+     "best_url": "https://developer-guides.tryotter.com/api-reference/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "contradicted",
+     "corrected_value": false,
+     "reason": "No Model Context Protocol (MCP) is mentioned in the developer documentation.",
+     "best_url": "https://developer-guides.tryotter.com/api-reference/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Evidence clearly lists an extensive section for Webhooks.",
+     "best_url": "https://developer-guides.tryotter.com/api-reference/"
+    },
+    {
+     "field": "verdict",
+     "status": "contradicted",
+     "corrected_value": "yellow",
+     "reason": "Due to several inaccurate claims by the research agent (auth methods, breadth, webhooks, mcp), the verdict should be yellow.",
+     "best_url": "https://developer-guides.tryotter.com/api-reference/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 93,
+  "name": "Fathom",
+  "category": "AI, Research and Media-native",
+  "hint": "fathom.video",
+  "one_liner": "An AI notetaking and meeting assistant that records, transcribes, and summarizes meetings, providing developer APIs and MCP integrations.",
+  "auth_methods": [
+   "API key",
+   "Bearer token",
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.fathom.ai/sdks/authentication",
+    "quote": "apiKeyAuth apiKey FATHOM_API_KEY_AUTH, bearerAuth http FATHOM_BEARER_AUTH"
+   },
+   {
+    "field": "access_model",
+    "url": "https://help.fathom.video/en/articles/8368641",
+    "quote": "Anyone can browse the API docs and start building!"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.fathom.ai/api-overview",
+    "quote": "This documentation describes Fathom's REST API."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://help.fathom.video/en/articles/11497793",
+    "quote": "MCP (Model Context Protocol) lets you connect Fathom to AI assistants like Claude and ChatGPT"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Webhooks are mentioned at the bottom of the OAuth documentation page.",
+  "needs_human": true,
+  "errors": [],
+  "sources_fetched": [
+   "https://help.fathom.video/en/articles/8368641",
+   "https://help.fathom.video/en/articles/11497793",
+   "https://developers.fathom.ai/sdks/authentication",
+   "https://developers.fathom.ai/oauth",
+   "https://fathom.video"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "API key",
+      "Bearer token",
+      "OAuth2"
+     ],
+     "reason": "Documentation shows support for both API keys and OAuth apps.",
+     "best_url": "https://help.fathom.video/en/articles/8368641"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "self_serve_free",
+     "reason": "Anyone can browse API docs and start building, supporting self-serve.",
+     "best_url": "https://help.fathom.video/en/articles/8368641"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "Documentation explicitly describes Fathom's REST API.",
+     "best_url": "https://developers.fathom.ai/api-overview"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "small",
+     "reason": "Focused endpoint set covering meetings, transcripts, and summaries.",
+     "best_url": "https://developers.fathom.ai/api-overview"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "Fathom provides an official MCP integration for Claude & ChatGPT.",
+     "best_url": "https://help.fathom.video/en/articles/11497793"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "not_found",
+     "corrected_value": false,
+     "reason": "Evidence pages do not mention webhooks.",
+     "best_url": ""
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "green",
+     "reason": "All major claims are supported by the provided developer documentation.",
+     "best_url": "https://help.fathom.video/en/articles/8368641"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "fathom",
+   "n_tools": 7,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 94,
+  "name": "Consensus",
+  "category": "AI, Research and Media-native",
+  "hint": "consensus.app (OAuth requested)",
+  "one_liner": "Consensus provides AI assistants and developers instant access to over 200 million peer-reviewed academic papers via an API and MCP server.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "contact_sales",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "red",
+  "main_blocker": "Enterprise API access requires contacting Consensus for API keys.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.consensus.app/docs/mcp",
+    "quote": "Authorization: Bearer YOUR_API_KEY"
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.consensus.app/docs/mcp",
+    "quote": "Contact Consensus for enterprise API access at consensus.app/home/api."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.consensus.app/",
+    "quote": "Query for relevant papers."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "MCP server supports self-serve OAuth, but dedicated API access keys require contacting sales/enterprise.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.consensus.app/docs/mcp",
+   "https://docs.consensus.app/",
+   "https://docs.consensus.app/reference",
+   "https://docs.consensus.app"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 2,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "OAuth2",
+      "Bearer token"
+     ],
+     "reason": "OAuth2 is used for connecting MCP clients and Bearer token is documented for enterprise API access.",
+     "best_url": "https://docs.consensus.app/docs/mcp"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "contact_sales",
+     "reason": "Enterprise API access requires contacting Consensus for enterprise access.",
+     "best_url": "https://docs.consensus.app/docs/mcp"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "Standard REST API endpoints are documented with OpenAPI schemas.",
+     "best_url": "https://docs.consensus.app/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "small",
+     "reason": "Only a couple of primary endpoints like search and fetch are documented.",
+     "best_url": "https://docs.consensus.app/docs/mcp"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "Consensus provides an official MCP server at https://mcp.consensus.app/mcp.",
+     "best_url": "https://docs.consensus.app/docs/mcp"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": false,
+     "reason": "There is no mention of webhooks in the documentation.",
+     "best_url": "https://docs.consensus.app/docs/mcp"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "yellow",
+     "reason": "The platform has an MCP server and search/fetch endpoints, but public direct REST API access is limited/contact sales.",
+     "best_url": "https://docs.consensus.app/docs/mcp"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  },
+  "human_corrections": [
+   {
+    "field": "verdict",
+    "from": "yellow",
+    "to": "red",
+    "source": "rubric consistency rule: contact_sales/no_public_api => red"
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "name": "Reducto",
+  "category": "AI, Research and Media-native",
+  "hint": "reducto.ai (document parsing)",
+  "one_liner": "Agentic document platform for parsing, extracting, splitting, editing, and classifying complex documents at scale using AI.",
+  "auth_methods": [
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.reducto.ai/agent-guide",
+    "quote": "Auth: Authorization: Bearer $REDUCTO_API_KEY"
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.reducto.ai/quickstart",
+    "quote": "Create a free account at studio.reducto.ai and sign up for a free account."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.reducto.ai/agent-guide",
+    "quote": "Base URL: https://platform.reducto.ai"
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://docs.reducto.ai/mcp-server",
+    "quote": "The Reducto MCP server connects AI agents directly to Reducto."
+   },
+   {
+    "field": "has_webhooks",
+    "url": "https://docs.reducto.ai/agent-guide",
+    "quote": "Process asynchronously with webhooks /parse_async , /extract_async , /split_async , /edit_async"
+   }
+  ],
+  "confidence": 1.0,
+  "notes": "Reducto provides SDKs in Python, Node.js, and Go, alongside a direct REST API and an official Model Context Protocol (MCP) server.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.reducto.ai/quickstart",
+   "https://docs.reducto.ai/mcp-server",
+   "https://docs.reducto.ai/agent-guide",
+   "https://docs.reducto.ai/sdk/python/overview",
+   "https://reducto.ai",
+   "https://docs.reducto.ai"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "API key",
+      "Bearer token"
+     ],
+     "reason": "Authentication is performed via API key and Bearer token headers or device-code OAuth flow saving an API key.",
+     "best_url": "https://docs.reducto.ai/agent-guide"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "self_serve_free",
+     "reason": "Documentation states users can create a free account directly at studio.reducto.ai.",
+     "best_url": "https://docs.reducto.ai/quickstart"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "Offers a REST API with endpoints like /parse, /extract, /split, /edit, /classify.",
+     "best_url": "https://docs.reducto.ai/agent-guide"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "small",
+     "reason": "API surface covers a specific, targeted set of document processing endpoints (parse, extract, split, classify, edit).",
+     "best_url": "https://docs.reducto.ai/agent-guide"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "Official Reducto MCP server (mcp-server-reducto) is documented and officially supported.",
+     "best_url": "https://docs.reducto.ai/mcp-server"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "Asynchronous endpoints supporting webhooks (/parse_async, /extract_async, etc.) are available.",
+     "best_url": "https://docs.reducto.ai/agent-guide"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "green",
+     "reason": "All claims are accurately verified against the documentation.",
+     "best_url": "https://docs.reducto.ai/quickstart"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 96,
+  "name": "Devin",
+  "category": "AI, Research and Media-native",
+  "hint": "docs.devin.ai (MCP)",
+  "one_liner": "An autonomous AI software engineer that can write, run, test code, and manage workflows via API and MCP.",
+  "auth_methods": [
+   "Bearer token",
+   "API key"
+  ],
+  "access_model": "paid_only",
+  "api_type": "REST",
+  "api_breadth": "medium",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "yellow",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.devin.ai/api-reference/authentication",
+    "quote": "Include your token in the Authorization header of every request: -H \"Authorization: Bearer cog_your_token_here\""
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.devin.ai",
+    "quote": "To access Devin, sign up at app.devin.ai . Individual and Teams plans are available."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.devin.ai/api-reference/overview",
+    "-H": "The Devin API enables you to integrate Devin into your applications, automate workflows, and build powerful tools."
+   }
+  ],
+  "confidence": 0.93,
+  "notes": "",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.devin.ai/api-reference/authentication",
+   "https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart",
+   "https://docs.devin.ai/cli/enterprise/devin-auth",
+   "https://docs.devin.ai/work-with-devin/devin-mcp",
+   "https://docs.devin.ai"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Bearer tokens and API keys are explicitly documented for authentication.",
+     "best_url": "https://docs.devin.ai/api-reference/authentication"
+    },
+    {
+     "field": "access_model",
+     "status": "contradicted",
+     "corrected_value": "paid_only",
+     "reason": "Access requires Individual and Teams plans or enterprise setup; not self_serve_free.",
+     "best_url": "https://docs.devin.ai"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The Devin API uses standard HTTP methods and endpoints structured like a REST API.",
+     "best_url": "https://docs.devin.ai/api-reference/overview"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Covers organization sessions, enterprise management, knowledge, playbooks, secrets, and audit logs.",
+     "best_url": "https://docs.devin.ai/api-reference/overview"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Documentation explicitly mentions MCP usage requirements and keys supported for Devin MCP.",
+     "best_url": "https://docs.devin.ai/api-reference/authentication"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "No webhooks are mentioned in the available documentation overview.",
+     "best_url": "https://docs.devin.ai/api-reference/overview"
+    },
+    {
+     "field": "verdict",
+     "status": "contradicted",
+     "corrected_value": "yellow",
+     "reason": "Access model was incorrect (listed as free instead of paid plans), requiring a correction.",
+     "best_url": "https://docs.devin.ai"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": true,
+   "slug": "devin_mcp",
+   "n_tools": 4,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 97,
+  "name": "higgsfield",
+  "category": "AI, Research and Media-native",
+  "hint": "higgsfield.ai/cli (content suite)",
+  "one_liner": "Higgsfield provides unified access to 30+ cutting-edge image, video, and audio generation models, supporting programmatic SDK/API access and an official Model Context Protocol (MCP) server for AI agents.",
+  "auth_methods": [
+   "API key",
+   "Session/cookie"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://github.com/higgsfield-ai/higgsfield-client",
+    "quote": "Authentication. Before using the client, set your API credentials as environment variables. You can use either a single key or separate API key..."
+   },
+   {
+    "field": "access_model",
+    "url": "https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP",
+    "quote": "New Higgsfield accounts ship with free credits, so you can run your first generations without committing to a paid plan first."
+   },
+   {
+    "field": "api_type",
+    "url": "https://videogenapi.com/higgsfield_v1-api",
+    "quote": "It supports text-to-video through a single POST endpoint."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://higgsfield.ai/mcp",
+    "quote": "Higgsfield MCP | AI Image & Video Generation for Any Agent... https://mcp.higgsfield.ai/mcp"
+   }
+  ],
+  "confidence": 0.93,
+  "notes": "The platform offers both a Python SDK/REST API and a hosted MCP server (https://mcp.higgsfield.ai/mcp) allowing agentic integrations without manual API key management.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://higgsfield.ai/mcp",
+   "https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP",
+   "https://cloud.higgsfield.ai/",
+   "https://higgsfield.ai/cli",
+   "https://docs.higgsfield.ai"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 3,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "API key",
+      "Session/cookie"
+     ],
+     "reason": "API keys and session authentication are both supported across documentation and MCP/cloud workflows.",
+     "best_url": "https://videogenapi.com/higgsfield_v1-api"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "self_serve_free",
+     "reason": "Users can sign up for free and get started instantly.",
+     "best_url": "https://videogenapi.com/higgsfield_v1-api"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "The evidence explicitly confirms REST endpoints and interface.",
+     "best_url": "https://videogenapi.com/higgsfield_v1-api"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "small",
+     "reason": "The API is focused on a specific text-to-video/generation model endpoint interface.",
+     "best_url": "https://videogenapi.com/higgsfield_v1-api"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "Higgsfield provides an official Model Context Protocol (MCP) server.",
+     "best_url": "https://higgsfield.ai/mcp"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "contradicted",
+     "corrected_value": true,
+     "reason": "Documentation explicitly mentions webhooks support and configuration.",
+     "best_url": "https://videogenapi.com/higgsfield_v1-api"
+    },
+    {
+     "field": "verdict",
+     "status": "contradicted",
+     "corrected_value": "yellow",
+     "reason": "Webhooks presence was missed by the agent, requiring a minor correction.",
+     "best_url": "https://videogenapi.com/higgsfield_v1-api"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 98,
+  "name": "Mermaid CLI",
+  "category": "AI, Research and Media-native",
+  "hint": "github.com/mermaid-js/mermaid-cli",
+  "one_liner": "A command-line interface tool for the Mermaid library that takes a mermaid definition file as input and generates an SVG, PNG, or PDF file as output.",
+  "auth_methods": [
+   "None (public)"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "SDK/CLI only",
+  "api_breadth": "small",
+  "has_official_mcp": false,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://github.com/mermaid-js/mermaid-cli",
+    "quote": "This is a command-line interface (CLI) for mermaid . It takes a mermaid definition file as input and generates an SVG/PNG/PDF file as output."
+   },
+   {
+    "field": "access_model",
+    "url": "https://github.com/mermaid-js/mermaid-cli",
+    "quote": "npm install -g @mermaid-js/mermaid-cli"
+   },
+   {
+    "field": "api_type",
+    "url": "https://github.com/mermaid-js/mermaid-cli",
+    "quote": "This is a command-line interface (CLI) for mermaid ."
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "Mermaid CLI is an open-source command-line tool and Node.js package with no traditional hosted API or authentication required. It can be installed freely via npm or Docker.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://github.com/mermaid-js/mermaid-cli",
+   "https://docs.github.com",
+   "https://developers.github.com",
+   "https://developer.github.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Mermaid CLI is an open-source command line tool that requires no authentication.",
+     "best_url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "It is an open-source tool available freely on npm.",
+     "best_url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "It operates strictly as a CLI/Node package without a remote web API.",
+     "best_url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Scope is small, focused entirely on rendering Mermaid diagrams.",
+     "best_url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "No mention of an official Model Context Protocol server.",
+     "best_url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "CLI tool does not support webhooks.",
+     "best_url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "All attributes align properly with an open source CLI tool.",
+     "best_url": "https://github.com/mermaid-js/mermaid-cli"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 99,
+  "name": "YouTube Transcript",
+  "category": "AI, Research and Media-native",
+  "hint": "transcriptapi.com",
+  "one_liner": "A YouTube Transcript API that provides access to video transcripts, search, channels, and playlists via REST API, MCP, and agent skills.",
+  "auth_methods": [
+   "Bearer token",
+   "API key"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://transcriptapi.com/",
+    "quote": "Authorization: Bearer API_KEY"
+   },
+   {
+    "field": "access_model",
+    "url": "https://transcriptapi.com/",
+    "quote": "100 free credits to try the API — no card required. Get started free"
+   },
+   {
+    "field": "api_type",
+    "url": "https://transcriptapi.com/",
+    "quote": "curl \"https://transcriptapi.com/api/v2/youtube/transcript?video_url=dQw4w9WgXcQ&format=json\""
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://transcriptapi.com/",
+    "quote": "claude mcp add --transport http transcript-api https://transcriptapi.com/mcp"
+   }
+  ],
+  "confidence": 0.97,
+  "notes": "Endpoints are structured cleanly under REST API v2 paths.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://transcriptapi.com/",
+   "https://apify.com/karamelo/youtube-transcripts/api",
+   "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+   "https://hub.docker.com/r/mcp/youtube-transcript",
+   "https://transcriptapi.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": [
+      "Bearer token",
+      "API key"
+     ],
+     "reason": "Requests use Authorization: Bearer API_KEY headers.",
+     "best_url": "https://transcriptapi.com/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": "self_serve_free",
+     "reason": "The page states 'Get Started Free' and mentions free endpoints like Track New Uploads.",
+     "best_url": "https://transcriptapi.com/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": "REST",
+     "reason": "Explicitly advertised as a REST API.",
+     "best_url": "https://transcriptapi.com/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": "small",
+     "reason": "The API offers a targeted set of endpoints specifically for YouTube transcripts, search, and channel browsing.",
+     "best_url": "https://transcriptapi.com/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "supported",
+     "corrected_value": true,
+     "reason": "The page explicitly mentions YouTube MCP and 'API Reference · MCP Tool'.",
+     "best_url": "https://transcriptapi.com/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "supported",
+     "corrected_value": false,
+     "reason": "There is no mention of webhooks on the evidence page.",
+     "best_url": "https://transcriptapi.com/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": "green",
+     "reason": "All claims are fully backed by the provided documentation page.",
+     "best_url": "https://transcriptapi.com/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
+  }
+ },
+ {
+  "id": 100,
+  "name": "Grain",
+  "category": "AI, Research and Media-native",
+  "hint": "grain.com (meeting notes)",
+  "one_liner": "An AI meeting recording and transcription tool that allows users to capture, summarize, and query meeting notes via API and MCP integrations.",
+  "auth_methods": [
+   "Bearer token",
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.grain.com/",
+    "quote": "Authorization: Bearer TOKEN where TOKEN is either the access token obtained in the OAuth2 flow, a Personal Access Token or a Workspace Access Token."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.grain.com/",
+    "quote": "PATs can be generated here: https://grain.com/app/settings/integrations?tab=api"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.grain.com/",
+    "quote": "POST /_/public-api/v2/recordings"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Personal API is available starting from the Starter plan, and Workspace API is available on the Business plan.",
+  "needs_human": true,
+  "errors": [],
+  "sources_fetched": [
+   "https://developers.grain.com/",
+   "https://grain.com/release-notes",
+   "https://docs.grainql.com/authentication",
+   "https://grain.com/integrations",
+   "https://grain.com"
+  ],
+  "verification": {
+   "checked": true,
+   "pages_refetched": 1,
+   "checks": [
+    {
+     "field": "auth_methods",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The documentation details both Bearer token (via Personal/Workspace Access Tokens) and OAuth2 authentication.",
+     "best_url": "https://developers.grain.com/"
+    },
+    {
+     "field": "access_model",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "Personal access tokens can be generated directly via user settings, supporting a self-serve model.",
+     "best_url": "https://developers.grain.com/"
+    },
+    {
+     "field": "api_type",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API uses standard REST principles with endpoints like POST /_/public-api/v2/recordings.",
+     "best_url": "https://developers.grain.com/"
+    },
+    {
+     "field": "api_breadth",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "The API docs show a limited surface area (recordings, OAuth2 token management), fitting a small breadth.",
+     "best_url": "https://developers.grain.com/"
+    },
+    {
+     "field": "has_official_mcp",
+     "status": "not_found",
+     "corrected_value": false,
+     "reason": "There is no mention of a Model Context Protocol (MCP) server in the documentation.",
+     "best_url": "https://developers.grain.com/"
+    },
+    {
+     "field": "has_webhooks",
+     "status": "not_found",
+     "corrected_value": false,
+     "reason": "The provided documentation does not mention webhooks support.",
+     "best_url": "https://developers.grain.com/"
+    },
+    {
+     "field": "verdict",
+     "status": "supported",
+     "corrected_value": null,
+     "reason": "API documentation is publicly accessible and provides clear instructions and examples.",
+     "best_url": "https://developers.grain.com/"
+    }
+   ]
+  },
+  "composio_status": {
+   "in_catalog": false,
+   "slug": "",
+   "n_tools": null,
+   "source": "composio_api"
   }
  }
 ]

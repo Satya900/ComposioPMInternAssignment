@@ -182,6 +182,8 @@ export default function Home() {
               <li>Ambiguous access models (free dev sandbox vs paid production, OAuth app review).</li>
               <li>Obscure or thin-documented apps where search finds marketing, not docs.</li>
               <li>The spot-check itself: hand-verifying a stratified sample against real docs.</li>
+              <li>Rubric consistency: 10 verdicts were corrected by human review + a documented rule (contact-sales access can&apos;t be green).</li>
+              <li>Known soft spot: <span className="font-mono">has_official_mcp</span> — official vs community MCP servers blur; treat that column as indicative.</li>
               <li>Judgment calls in the pattern analysis and this page&apos;s framing.</li>
             </ul>
           </div>

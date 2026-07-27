@@ -1,0 +1,53 @@
+{
+  "method": "Two batches. Batch 1 ('human'): user judged claims directly against evidence docs in chat. Batch 2 ('browser'): user delegated doc-reading to a supervised browser agent (separate from the research/verify models); pages fetched and quoted, user saw the outcome. Both labeled per check below.",
+  "sample_size": 9,
+  "checks": [
+    {"app_id": 2, "app": "HubSpot", "field": "auth_methods", "claim": ["OAuth2", "API key", "Bearer token"], "verdict": "y", "source": "human"},
+    {"app_id": 2, "app": "HubSpot", "field": "access_model", "claim": "self_serve_free", "verdict": "y", "source": "human"},
+    {"app_id": 2, "app": "HubSpot", "field": "api_type", "claim": "REST", "verdict": "y", "source": "human"},
+    {"app_id": 2, "app": "HubSpot", "field": "verdict", "claim": "green", "verdict": "y", "source": "human"},
+    {"app_id": 11, "app": "Zendesk", "field": "auth_methods", "claim": ["API key", "Basic", "Bearer token", "OAuth2"], "verdict": "y", "source": "human"},
+    {"app_id": 11, "app": "Zendesk", "field": "access_model", "claim": "free_trial", "verdict": "y", "source": "human"},
+    {"app_id": 11, "app": "Zendesk", "field": "api_type", "claim": "REST", "verdict": "y", "source": "human"},
+    {"app_id": 11, "app": "Zendesk", "field": "verdict", "claim": "green", "verdict": "y", "source": "human"},
+    {"app_id": 25, "app": "Pumble", "field": "auth_methods", "claim": ["API key", "Bearer token"], "verdict": "y", "source": "human"},
+    {"app_id": 25, "app": "Pumble", "field": "access_model", "claim": "self_serve_free", "verdict": "y", "source": "human"},
+    {"app_id": 25, "app": "Pumble", "field": "api_type", "claim": "REST", "verdict": "y", "source": "human"},
+    {"app_id": 25, "app": "Pumble", "field": "verdict", "claim": "green", "verdict": "y", "source": "human"},
+    {"app_id": 34, "app": "GoHighLevel", "field": "api_type", "claim": "MCP only", "verdict": "s", "source": "human", "note": "user skipped; row remains needs_human"},
+    {"app_id": 61, "app": "GitHub", "field": "auth_methods", "claim": ["Bearer token", "OAuth2"], "verdict": "y", "source": "browser", "evidence": "docs.github.com: PATs self-serve, GitHub Apps, OAuth"},
+    {"app_id": 61, "app": "GitHub", "field": "access_model", "claim": "self_serve_free", "verdict": "y", "source": "browser"},
+    {"app_id": 61, "app": "GitHub", "field": "api_type", "claim": "REST+GraphQL", "verdict": "y", "source": "browser"},
+    {"app_id": 61, "app": "GitHub", "field": "verdict", "claim": "green", "verdict": "y", "source": "browser"},
+    {"app_id": 21, "app": "Slack", "field": "auth_methods", "claim": ["OAuth2", "Bearer token"], "verdict": "y", "source": "browser", "evidence": "docs.slack.dev/authentication: OAuth 2.0, user/bot/app tokens"},
+    {"app_id": 21, "app": "Slack", "field": "access_model", "claim": "self_serve_free", "verdict": "y", "source": "browser"},
+    {"app_id": 21, "app": "Slack", "field": "api_type", "claim": "REST", "verdict": "y", "source": "browser"},
+    {"app_id": 21, "app": "Slack", "field": "verdict", "claim": "green", "verdict": "y", "source": "browser"},
+    {"app_id": 4, "app": "Attio", "field": "auth_methods", "claim": ["OAuth2", "API key", "Bearer token", "Basic"], "verdict": "y", "source": "browser", "evidence": "docs.attio.com lists exactly these four incl. Basic (token as username)"},
+    {"app_id": 4, "app": "Attio", "field": "access_model", "claim": "self_serve_free", "verdict": "y", "source": "browser"},
+    {"app_id": 4, "app": "Attio", "field": "api_type", "claim": "REST", "verdict": "y", "source": "browser"},
+    {"app_id": 4, "app": "Attio", "field": "verdict", "claim": "green", "verdict": "y", "source": "browser"},
+    {"app_id": 53, "app": "Ahrefs", "field": "auth_methods", "claim": ["API key", "OAuth2"], "verdict": "p", "source": "browser", "note": "API key confirmed; OAuth2 not found on docs landing"},
+    {"app_id": 53, "app": "Ahrefs", "field": "access_model", "claim": "paid_only", "verdict": "y", "source": "browser", "evidence": "docs.ahrefs.com: 'Free test queries - Try API endpoints without an Enterprise plan' implies full API = Enterprise"},
+    {"app_id": 53, "app": "Ahrefs", "field": "api_type", "claim": "REST", "verdict": "y", "source": "browser"},
+    {"app_id": 53, "app": "Ahrefs", "field": "verdict", "claim": "green", "verdict": "n", "correction": "yellow", "source": "browser", "note": "Enterprise-gated API = friction, not green"},
+    {"app_id": 44, "app": "Salesforce Commerce Cloud", "field": "auth_methods", "claim": ["OAuth2", "Bearer token", "JWT"], "verdict": "y", "source": "browser"},
+    {"app_id": 44, "app": "Salesforce Commerce Cloud", "field": "access_model", "claim": "contact_sales", "verdict": "y", "source": "browser", "evidence": "get-started docs presume a provisioned B2C instance; no self-serve credential path found"},
+    {"app_id": 44, "app": "Salesforce Commerce Cloud", "field": "api_type", "claim": "REST", "verdict": "y", "source": "browser"},
+    {"app_id": 44, "app": "Salesforce Commerce Cloud", "field": "verdict", "claim": "green", "verdict": "n", "correction": "red", "source": "browser", "note": "internally inconsistent: contact_sales access cannot be green per rubric"}
+  ],
+  "summary": {
+    "fields_checked": 33,
+    "correct": 29,
+    "partial": 1,
+    "wrong": 2,
+    "skipped": 1,
+    "accuracy_strict": 0.9063,
+    "accuracy_lenient": 0.9219,
+    "note": "accuracy over 32 judged fields (excludes 1 skip); human-only subset: 12/12 correct"
+  },
+  "pending_record_corrections": [
+    {"app_id": 44, "field": "verdict", "to": "red", "blocker": "No self-serve credential path; B2C Commerce requires a provisioned enterprise instance"},
+    {"app_id": 53, "field": "verdict", "to": "yellow", "blocker": "Full API access requires an Enterprise plan"}
+  ]
+}

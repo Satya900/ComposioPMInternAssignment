@@ -1,1 +1,932 @@
-[]
+[
+ {
+  "app_id": 1,
+  "app": "Salesforce",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "Salesforce does not maintain an official Model Context Protocol (MCP) server.",
+  "url": "https://salesforce.com"
+ },
+ {
+  "app_id": 1,
+  "app": "Salesforce",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Salesforce supports webhooks via Outbound Messages, Event Relays, and Apex callouts.",
+  "url": "https://salesforce.com"
+ },
+ {
+  "app_id": 6,
+  "app": "Podio",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "Podio does not provide an official Model Context Protocol (MCP) server.",
+  "url": "https://developers.podio.com"
+ },
+ {
+  "app_id": 6,
+  "app": "Podio",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "The verdict should be yellow because official MCP support was incorrectly claimed as true.",
+  "url": "https://developers.podio.com"
+ },
+ {
+  "app_id": 7,
+  "app": "Zoho CRM",
+  "field": "access_model",
+  "pass1_value": "free_trial",
+  "corrected_value": "self_serve_free",
+  "reason": "Zoho CRM offers a permanent freemium edition for up to 3 users in addition to free trials.",
+  "url": "https://zoho.com/crm"
+ },
+ {
+  "app_id": 7,
+  "app": "Zoho CRM",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Zoho CRM natively supports webhooks via workflow rules and the Notification API.",
+  "url": "https://www.zoho.com/crm/developer/mcp.html"
+ },
+ {
+  "app_id": 9,
+  "app": "Copper",
+  "field": "auth_methods",
+  "pass1_value": [
+   "OAuth2",
+   "API key",
+   "Basic"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "API key"
+  ],
+  "reason": "Copper supports OAuth2 and legacy API keys, but does not support standard HTTP Basic authentication.",
+  "url": "https://developer.copper.com/introduction/oauth/index.html"
+ },
+ {
+  "app_id": 9,
+  "app": "Copper",
+  "field": "access_model",
+  "pass1_value": "contact_sales",
+  "corrected_value": "paid_only",
+  "reason": "Copper API keys are accessible via paid user account settings, rather than requiring contact with sales to purchase special API access.",
+  "url": "https://developer.copper.com/introduction/oauth/index.html"
+ },
+ {
+  "app_id": 9,
+  "app": "Copper",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "Copper does not offer an official Model Context Protocol (MCP) server.",
+  "url": ""
+ },
+ {
+  "app_id": 10,
+  "app": "DealCloud",
+  "field": "auth_methods",
+  "pass1_value": [
+   "API key",
+   "Bearer token"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "API key",
+   "Bearer token"
+  ],
+  "reason": "DealCloud uses OAuth2 client credentials via its /oauth/token endpoint using Client ID and API Key to issue Bearer tokens.",
+  "url": "https://developers.anduintransact.com/docs/step-1-retrieve-credentials-of-3rd-party-apps-7"
+ },
+ {
+  "app_id": 10,
+  "app": "DealCloud",
+  "field": "has_webhooks",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "Real-time event architecture in DealCloud relies on the Publications API using a Poll and Acknowledge model rather than HTTP webhooks.",
+  "url": "https://api.docs.dealcloud.com/docs"
+ },
+ {
+  "app_id": 10,
+  "app": "DealCloud",
+  "field": "verdict",
+  "pass1_value": "yellow",
+  "corrected_value": "green",
+  "reason": "DealCloud provides fully open, public API documentation, interactive Swagger specs, SDKs, and an official MCP server preview.",
+  "url": "https://api.docs.dealcloud.com/docs"
+ },
+ {
+  "app_id": 11,
+  "app": "Zendesk",
+  "field": "auth_methods",
+  "pass1_value": [
+   "API key",
+   "Basic",
+   "Bearer token",
+   "OAuth2",
+   "JWT"
+  ],
+  "corrected_value": [
+   "API key",
+   "Basic",
+   "Bearer token",
+   "OAuth2"
+  ],
+  "reason": "Zendesk API authentication supports API token (via Basic auth format), Basic authentication, and OAuth2 Bearer tokens; JWT is not an API authentication method.",
+  "url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/"
+ },
+ {
+  "app_id": 13,
+  "app": "Freshdesk",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "Freshdesk does not offer an official Model Context Protocol (MCP) server.",
+  "url": "https://developers.freshdesk.com/"
+ },
+ {
+  "app_id": 13,
+  "app": "Freshdesk",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Freshdesk supports webhooks natively through its ticket automations and rules engine.",
+  "url": "https://developers.freshdesk.com/"
+ },
+ {
+  "app_id": 15,
+  "app": "Pylon",
+  "field": "auth_methods",
+  "pass1_value": [
+   "Bearer token",
+   "OAuth2"
+  ],
+  "corrected_value": [
+   "Bearer token"
+  ],
+  "reason": "The Pylon API authentication documentation explicitly states that it uses Bearer authentication with API tokens generated from the dashboard; OAuth2 is not mentioned.",
+  "url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication"
+ },
+ {
+  "app_id": 16,
+  "app": "LiveAgent",
+  "field": "auth_methods",
+  "pass1_value": [
+   "API key",
+   "Bearer token",
+   "OAuth2"
+  ],
+  "corrected_value": [
+   "API key"
+  ],
+  "reason": "LiveAgent REST API v3 authenticates using API keys (via headers or query parameters), not OAuth2 or Bearer tokens.",
+  "url": "https://support.liveagent.com/802463-REST-API"
+ },
+ {
+  "app_id": 16,
+  "app": "LiveAgent",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "LiveAgent does not provide an official Model Context Protocol (MCP) server.",
+  "url": ""
+ },
+ {
+  "app_id": 16,
+  "app": "LiveAgent",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "LiveAgent supports webhooks via rule actions (HTTP POST) and webhook integrations.",
+  "url": "https://support.liveagent.com/802463-REST-API"
+ },
+ {
+  "app_id": 16,
+  "app": "LiveAgent",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "LiveAgent lacks an official MCP server and claims regarding webhooks and authentication methods were inaccurate.",
+  "url": ""
+ },
+ {
+  "app_id": 17,
+  "app": "Plain",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "free_trial",
+  "reason": "Plain offers a self-serve free trial ('Start a trial') rather than a permanent free tier.",
+  "url": "https://www.plain.com"
+ },
+ {
+  "app_id": 17,
+  "app": "Plain",
+  "field": "api_breadth",
+  "pass1_value": "small",
+  "corrected_value": "large",
+  "reason": "Plain is API-first and built entirely on its GraphQL API, exposing all UI capabilities programmatically without limitations.",
+  "url": "https://www.plain.com/docs/graphql/introduction"
+ },
+ {
+  "app_id": 17,
+  "app": "Plain",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Plain supports webhooks and workflows to trigger external services and call user APIs.",
+  "url": "https://www.plain.com"
+ },
+ {
+  "app_id": 18,
+  "app": "Help Scout",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "free_trial",
+  "reason": "Help Scout offers a free trial ('Start for Free'), but requires a paid subscription as there is no permanent self-serve free plan.",
+  "url": "https://www.helpscout.com/"
+ },
+ {
+  "app_id": 18,
+  "app": "Help Scout",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "The claims are mostly accurate, but the access_model was incorrectly listed as self_serve_free instead of free_trial.",
+  "url": "https://www.helpscout.com/"
+ },
+ {
+  "app_id": 19,
+  "app": "Gorgias",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "paid_only",
+  "reason": "Gorgias API access requires a paid Helpdesk subscription plan; there is no permanent free tier.",
+  "url": "https://docs.gorgias.com/en-US/rest-api-208286"
+ },
+ {
+  "app_id": 19,
+  "app": "Gorgias",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Gorgias natively supports webhooks and HTTP integrations for event notifications.",
+  "url": "https://developers.gorgias.com/reference/introduction"
+ },
+ {
+  "app_id": 20,
+  "app": "Gladly",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "paid_only",
+  "reason": "Gladly is a paid enterprise customer service platform; API access requires an active customer instance/organization.",
+  "url": "https://developer.gladly.com/rest/"
+ },
+ {
+  "app_id": 20,
+  "app": "Gladly",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "The access_model claim ('self_serve_free') is inaccurate, as Gladly is a paid product.",
+  "url": "https://developer.gladly.com/rest/"
+ },
+ {
+  "app_id": 22,
+  "app": "Twilio",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "free_trial",
+  "reason": "Twilio provides a free trial rather than a full self-serve free tier.",
+  "url": "https://twilio.com"
+ },
+ {
+  "app_id": 25,
+  "app": "Pumble",
+  "field": "api_breadth",
+  "pass1_value": "small",
+  "corrected_value": "medium",
+  "reason": "The API key documentation lists basic messaging and channel management. The MCP server documentation lists a comprehensive set of tools including message CRUD, channel CRUD, user listing, file fetching, call link creation, and workspace info, which collectively indicate a 'medium' breadth.",
+  "url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/"
+ },
+ {
+  "app_id": 25,
+  "app": "Pumble",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Both evidence pages list a related article titled 'Connect Zoom to Pumble with Zapier and Webhooks', strongly implying that Pumble supports webhooks for integrations.",
+  "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/"
+ },
+ {
+  "app_id": 26,
+  "app": "Discord",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "The 'applications.store.update' OAuth2 scope explicitly allows apps to 'read and update store data (SKUs, store listings, achievements, etc.) for a user’s applications,' indicating the existence of an official marketplace or store for applications.",
+  "url": "https://docs.discord.com/developers/topics/oauth2"
+ },
+ {
+  "app_id": 26,
+  "app": "Discord",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "One of the factual claims ('has_official_mcp') was contradicted by the evidence, warranting a 'yellow' verdict instead of 'green'.",
+  "url": ""
+ },
+ {
+  "app_id": 27,
+  "app": "Telegram",
+  "field": "auth_methods",
+  "pass1_value": [
+   "Bearer token",
+   "API key",
+   "Other"
+  ],
+  "corrected_value": [
+   "API key"
+  ],
+  "reason": "The Telegram Bot API uses an 'API bot access token' which functions as an API key, typically included in the URL path, not as a Bearer token.",
+  "url": "https://docs.n8n.io/integrations/builtin/credentials/telegram"
+ },
+ {
+  "app_id": 28,
+  "app": "WhatsApp Business",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "free_trial",
+  "reason": "The platform offers 'Free access to test numbers, code samples, webhooks, a sandbox and more' but also has a 'Pricing overview', indicating it's not entirely free for full usage. 'Free trial' better describes this model.",
+  "url": "https://whatsappbusiness.com/developers/developer-hub/"
+ },
+ {
+  "app_id": 28,
+  "app": "WhatsApp Business",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "The developer hub explicitly provides a 'Find a Partner' link, indicating the existence of official partners (often referred to as MCPs or BSPs).",
+  "url": "https://whatsappbusiness.com/developers/developer-hub/"
+ },
+ {
+  "app_id": 29,
+  "app": "Aircall",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "partner_gated",
+  "reason": "Access for technology partners requires signing up and getting OAuth credentials from Aircall, implying a review/approval process ('We will get back to you shortly'). Access for Aircall customers implies they are already paying for the Aircall service. It is not self-serve free.",
+  "url": "https://developer.aircall.io/api-references/"
+ },
+ {
+  "app_id": 29,
+  "app": "Aircall",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "The documentation explicitly mentions an 'Aircall App Marketplace' where technology partners can list their applications.",
+  "url": "https://developer.aircall.io/api-references/"
+ },
+ {
+  "app_id": 29,
+  "app": "Aircall",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "The access model is not self-serve free; it requires either being an Aircall customer or going through a partner approval process, which introduces friction for developers and prevents a 'green' verdict.",
+  "url": "https://developer.aircall.io/api-references/"
+ },
+ {
+  "app_id": 31,
+  "app": "Google Ads",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Google Ads has a comprehensive official web interface (Google Ads UI) for managing campaigns, which serves as its management control panel.",
+  "url": "https://developers.google.com/google-ads"
+ },
+ {
+  "app_id": 34,
+  "app": "GoHighLevel",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "paid_only",
+  "reason": "Access to the API requires an existing GoHighLevel sub-account/location, which is part of a paid subscription to the GoHighLevel platform.",
+  "url": "https://marketplace.gohighlevel.com/docs/other/mcp/index.html"
+ },
+ {
+  "app_id": 34,
+  "app": "GoHighLevel",
+  "field": "api_type",
+  "pass1_value": "REST",
+  "corrected_value": "MCP only",
+  "reason": "The evidence explicitly describes the API as an 'MCP (Model Context Protocol) server' designed for AI agents, not a general REST API.",
+  "url": "https://marketplace.gohighlevel.com/docs/other/mcp/index.html"
+ },
+ {
+  "app_id": 34,
+  "app": "GoHighLevel",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "The access model claim was fundamentally incorrect (paid_only vs self_serve_free), and the API type was misidentified (MCP only vs REST). Webhooks were also not found.",
+  "url": ""
+ },
+ {
+  "app_id": 35,
+  "app": "Mailchimp",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "The documentation explicitly states that Mailchimp uses the OpenAPI Specification to describe each endpoint, which is a machine-readable API specification.",
+  "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/"
+ },
+ {
+  "app_id": 39,
+  "app": "Threads (Meta)",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "While from a major vendor, the Threads API is very new (launched June 2024) and still evolving, warranting a 'yellow' verdict for caution and potential changes, rather than a fully 'green' stable status.",
+  "url": ""
+ },
+ {
+  "app_id": 40,
+  "app": "SendGrid",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "SendGrid is an email API service, not a multi-cloud platform. The concept of an 'official MCP' does not apply to this product.",
+  "url": "https://sendgrid.com"
+ },
+ {
+  "app_id": 44,
+  "app": "Salesforce Commerce Cloud",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Salesforce Commerce Cloud APIs (OCAPI/SCAPI) do support event notifications and webhooks for various business events such as order changes and product updates.",
+  "url": ""
+ },
+ {
+  "app_id": 44,
+  "app": "Salesforce Commerce Cloud",
+  "field": "verdict",
+  "pass1_value": "yellow",
+  "corrected_value": "green",
+  "reason": "While the access model is 'contact_sales', the comprehensive API breadth, RESTful nature, robust authentication, official marketplace, and the presence of webhooks indicate a strong and well-supported integration platform, warranting a 'green' verdict.",
+  "url": ""
+ },
+ {
+  "app_id": 45,
+  "app": "Magento (Adobe Commerce)",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "The page states 'Get Developer Certification Grow your skills and get hired by partners', explicitly mentioning partners. Adobe Commerce also has an official marketplace (Adobe Exchange) for extensions.",
+  "url": "https://developer.adobe.com/commerce"
+ },
+ {
+  "app_id": 51,
+  "app": "DataForSEO",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "free_trial",
+  "reason": "The documentation highlights a 'Free Unlimited Trial' rather than a permanent free tier.",
+  "url": "https://docs.dataforseo.com/v3/"
+ },
+ {
+  "app_id": 53,
+  "app": "Ahrefs",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "paid_only",
+  "reason": "Ahrefs API v3 is restricted to Enterprise plan subscribers, although a limited 'Free test queries' tool exists for evaluation.",
+  "url": "https://ahrefs.com/api"
+ },
+ {
+  "app_id": 60,
+  "app": "Clay",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Clay supports inbound webhooks as a primary source to trigger workflows and add rows to tables, which is a core feature of the platform.",
+  "url": "https://clay.com"
+ },
+ {
+  "app_id": 61,
+  "app": "GitHub",
+  "field": "api_type",
+  "pass1_value": "REST",
+  "corrected_value": "REST+GraphQL",
+  "reason": "While the source focuses on REST, GitHub is well-known for offering both REST and GraphQL APIs.",
+  "url": "https://docs.github.com/rest"
+ },
+ {
+  "app_id": 61,
+  "app": "GitHub",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "GitHub has released an official Model Context Protocol (MCP) server for its platform.",
+  "url": "https://github.com/modelcontextprotocol/servers"
+ },
+ {
+  "app_id": 63,
+  "app": "Netlify",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Netlify supports extensive outgoing webhooks (notifications) for deployment events and incoming build hooks.",
+  "url": "https://docs.netlify.com/api"
+ },
+ {
+  "app_id": 64,
+  "app": "Cloudflare",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Cloudflare maintains an official Model Context Protocol (MCP) server for its developer platform (Workers, D1, KV).",
+  "url": "https://github.com/cloudflare/mcp-server-cloudflare"
+ },
+ {
+  "app_id": 64,
+  "app": "Cloudflare",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Cloudflare supports webhooks for notifications, health check alerts, and Logpush destinations.",
+  "url": "https://developers.cloudflare.com/notifications/observe-notifications/webhooks/"
+ },
+ {
+  "app_id": 67,
+  "app": "Snowflake",
+  "field": "auth_methods",
+  "pass1_value": [
+   "OAuth2",
+   "Basic",
+   "Bearer token",
+   "JWT"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "Bearer token",
+   "JWT",
+   "Other"
+  ],
+  "reason": "Snowflake's REST API supports OAuth2, JWT (via Key Pair), Programmatic Access Tokens (Bearer), and Workload Identity Federation (Other), but does not support Basic authentication.",
+  "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+ },
+ {
+  "app_id": 67,
+  "app": "Snowflake",
+  "field": "verdict",
+  "pass1_value": "yellow",
+  "corrected_value": "green",
+  "reason": "Snowflake is a top-tier enterprise platform with a robust, well-documented REST API and official MCP support, warranting a green verdict.",
+  "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+ },
+ {
+  "app_id": 68,
+  "app": "MongoDB Atlas",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "MongoDB provides an official Model Context Protocol (MCP) server for Atlas.",
+  "url": "https://github.com/mongodb-developer/mcp-server-mongodb"
+ },
+ {
+  "app_id": 68,
+  "app": "MongoDB Atlas",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Atlas supports webhooks for alerts and through its App Services (Triggers).",
+  "url": "https://www.mongodb.com/docs/atlas/tutorial/configure-external-notifications/"
+ },
+ {
+  "app_id": 69,
+  "app": "Datadog",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Datadog provides a robust Webhooks integration to send notifications and alerts to external URLs.",
+  "url": "https://docs.datadoghq.com/api"
+ },
+ {
+  "app_id": 70,
+  "app": "Sentry",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Sentry provides webhooks through its Integration Platform to notify external services of events.",
+  "url": "https://docs.sentry.io/api/guides/integration-platform/"
+ },
+ {
+  "app_id": 71,
+  "app": "Notion",
+  "field": "auth_methods",
+  "pass1_value": [
+   "OAuth2",
+   "Bearer token",
+   "Basic"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "reason": "The documentation explicitly mentions OAuth 2.0 and Bearer tokens for internal and personal access tokens, but does not mention Basic authentication.",
+  "url": "https://developers.notion.com/reference/authentication"
+ },
+ {
+  "app_id": 71,
+  "app": "Notion",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "There is no mention of an official Model Context Protocol (MCP) implementation in Notion's developer documentation.",
+  "url": "https://developers.notion.com"
+ },
+ {
+  "app_id": 72,
+  "app": "Airtable",
+  "field": "api_type",
+  "pass1_value": "MCP only",
+  "corrected_value": "REST",
+  "reason": "While Airtable recently launched an MCP server, its primary and most widely used interface is a robust REST API.",
+  "url": "https://airtable.com/developers"
+ },
+ {
+  "app_id": 72,
+  "app": "Airtable",
+  "field": "api_breadth",
+  "pass1_value": "small",
+  "corrected_value": "large",
+  "reason": "Airtable's API is extensive, covering record manipulation, schema management (bases/tables/fields), and metadata.",
+  "url": "https://airtable.com/developers"
+ },
+ {
+  "app_id": 72,
+  "app": "Airtable",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Airtable has a well-documented Webhooks API for monitoring changes to records and tables.",
+  "url": "https://airtable.com/developers"
+ },
+ {
+  "app_id": 74,
+  "app": "Jira",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Jira has extensive webhook support, as listed in the REST API v3 documentation.",
+  "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+ },
+ {
+  "app_id": 75,
+  "app": "Asana",
+  "field": "auth_methods",
+  "pass1_value": [
+   "OAuth2",
+   "Bearer token",
+   "Session/cookie"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "reason": "Asana uses OAuth 2.0 and Bearer tokens (PATs/Service Accounts); session/cookie is not a supported method for API authentication.",
+  "url": "https://developers.asana.com/docs/authentication"
+ },
+ {
+  "app_id": 75,
+  "app": "Asana",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "While Asana provides an llms.txt and OpenAPI spec for AI agents, they do not have an official Model Context Protocol (MCP) server implementation.",
+  "url": "https://developers.asana.com/docs/authentication"
+ },
+ {
+  "app_id": 79,
+  "app": "Smartsheet",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Smartsheet has a well-documented Webhooks API for real-time data changes.",
+  "url": "https://smartsheet.com/developers"
+ },
+ {
+  "app_id": 79,
+  "app": "Smartsheet",
+  "field": "verdict",
+  "pass1_value": "yellow",
+  "corrected_value": "green",
+  "reason": "Smartsheet offers a mature REST API, official SDKs, and a new official MCP server, making it a top-tier integration candidate.",
+  "url": "https://smartsheet.com/developers"
+ },
+ {
+  "app_id": 80,
+  "app": "Harvest",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "There is no evidence of an official Model Context Protocol (MCP) server provided by Harvest; existing implementations are community-driven.",
+  "url": "https://help.getharvest.com/api-v2/"
+ },
+ {
+  "app_id": 80,
+  "app": "Harvest",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Harvest provides a dedicated Webhooks API for real-time event notifications, which is a standard part of their V2 API.",
+  "url": "https://help.getharvest.com/api-v2/"
+ },
+ {
+  "app_id": 83,
+  "app": "Binance",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "No mention of an official Model Context Protocol (MCP) server in the documentation or platform features.",
+  "url": "https://docs.binance.us/"
+ },
+ {
+  "app_id": 83,
+  "app": "Binance",
+  "field": "has_webhooks",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "Binance uses WebSockets (User Data Streams) rather than traditional webhooks for real-time account and market updates.",
+  "url": "https://docs.binance.us/"
+ },
+ {
+  "app_id": 83,
+  "app": "Binance",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "Some claims made by the agent (such as official MCP and webhooks) are inaccurate, lowering the verdict to yellow.",
+  "url": "https://docs.binance.us/"
+ },
+ {
+  "app_id": 85,
+  "app": "iPayX",
+  "field": "auth_methods",
+  "pass1_value": [],
+  "corrected_value": [
+   "API key",
+   "Bearer token",
+   "None (public)"
+  ],
+  "reason": "The service supports unauthenticated public endpoints as well as API keys/Bearer tokens for advanced features like live quotes and forensic reports.",
+  "url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+ },
+ {
+  "app_id": 85,
+  "app": "iPayX",
+  "field": "access_model",
+  "pass1_value": "contact_sales",
+  "corrected_value": "self_serve_free",
+  "reason": "Free tiers are available instantly (no signup required for basic tools, free keys on ipayx.ai), so contact_sales is incorrect.",
+  "url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+ },
+ {
+  "app_id": 86,
+  "app": "QuickBooks",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "There is no official Model Context Protocol (MCP) server provided by Intuit.",
+  "url": "https://developer.intuit.com/app/developer/qbo/docs/develop"
+ },
+ {
+  "app_id": 87,
+  "app": "Xero",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Xero provides a robust webhooks implementation for events in the Accounting and Payroll APIs.",
+  "url": "https://developer.xero.com/documentation/guides/webhooks/overview/"
+ },
+ {
+  "app_id": 88,
+  "app": "Brex",
+  "field": "auth_methods",
+  "pass1_value": [
+   "Bearer token",
+   "API key",
+   "OAuth2"
+  ],
+  "corrected_value": [
+   "Bearer token"
+  ],
+  "reason": "Brex documentation specifies generating a user token and passing it in headers via Bearer authentication.",
+  "url": "https://developer.brex.com/guides/authentication"
+ },
+ {
+  "app_id": 90,
+  "app": "PitchBook",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "No official Model Context Protocol (MCP) server exists for PitchBook.",
+  "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "auth_methods",
+  "pass1_value": [
+   "Bearer token",
+   "OAuth2",
+   "Basic",
+   "API key"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "reason": "Evidence explicitly states OAuth2.0 and Bearer token usage, but does not mention Basic or API key.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "api_breadth",
+  "pass1_value": "small",
+  "corrected_value": "large",
+  "reason": "The API contains numerous endpoints covering Orders, Menus, Delivery, Finance, Inventory, Storefront, and Reports, indicating a large breadth.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "No Model Context Protocol (MCP) is mentioned in the developer documentation.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Evidence clearly lists an extensive section for Webhooks.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "Due to several inaccurate claims by the research agent (auth methods, breadth, webhooks, mcp), the verdict should be yellow.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 96,
+  "app": "Devin",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "paid_only",
+  "reason": "Access requires Individual and Teams plans or enterprise setup; not self_serve_free.",
+  "url": "https://docs.devin.ai"
+ },
+ {
+  "app_id": 96,
+  "app": "Devin",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "Access model was incorrect (listed as free instead of paid plans), requiring a correction.",
+  "url": "https://docs.devin.ai"
+ },
+ {
+  "app_id": 97,
+  "app": "higgsfield",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Documentation explicitly mentions webhooks support and configuration.",
+  "url": "https://videogenapi.com/higgsfield_v1-api"
+ },
+ {
+  "app_id": 97,
+  "app": "higgsfield",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "Webhooks presence was missed by the agent, requiring a minor correction.",
+  "url": "https://videogenapi.com/higgsfield_v1-api"
+ }
+]

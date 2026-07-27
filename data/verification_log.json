@@ -535,5 +535,398 @@
   "corrected_value": true,
   "reason": "GitHub has released an official Model Context Protocol (MCP) server for its platform.",
   "url": "https://github.com/modelcontextprotocol/servers"
+ },
+ {
+  "app_id": 63,
+  "app": "Netlify",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Netlify supports extensive outgoing webhooks (notifications) for deployment events and incoming build hooks.",
+  "url": "https://docs.netlify.com/api"
+ },
+ {
+  "app_id": 64,
+  "app": "Cloudflare",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Cloudflare maintains an official Model Context Protocol (MCP) server for its developer platform (Workers, D1, KV).",
+  "url": "https://github.com/cloudflare/mcp-server-cloudflare"
+ },
+ {
+  "app_id": 64,
+  "app": "Cloudflare",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Cloudflare supports webhooks for notifications, health check alerts, and Logpush destinations.",
+  "url": "https://developers.cloudflare.com/notifications/observe-notifications/webhooks/"
+ },
+ {
+  "app_id": 67,
+  "app": "Snowflake",
+  "field": "auth_methods",
+  "pass1_value": [
+   "OAuth2",
+   "Basic",
+   "Bearer token",
+   "JWT"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "Bearer token",
+   "JWT",
+   "Other"
+  ],
+  "reason": "Snowflake's REST API supports OAuth2, JWT (via Key Pair), Programmatic Access Tokens (Bearer), and Workload Identity Federation (Other), but does not support Basic authentication.",
+  "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+ },
+ {
+  "app_id": 67,
+  "app": "Snowflake",
+  "field": "verdict",
+  "pass1_value": "yellow",
+  "corrected_value": "green",
+  "reason": "Snowflake is a top-tier enterprise platform with a robust, well-documented REST API and official MCP support, warranting a green verdict.",
+  "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+ },
+ {
+  "app_id": 68,
+  "app": "MongoDB Atlas",
+  "field": "has_official_mcp",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "MongoDB provides an official Model Context Protocol (MCP) server for Atlas.",
+  "url": "https://github.com/mongodb-developer/mcp-server-mongodb"
+ },
+ {
+  "app_id": 68,
+  "app": "MongoDB Atlas",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Atlas supports webhooks for alerts and through its App Services (Triggers).",
+  "url": "https://www.mongodb.com/docs/atlas/tutorial/configure-external-notifications/"
+ },
+ {
+  "app_id": 69,
+  "app": "Datadog",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Datadog provides a robust Webhooks integration to send notifications and alerts to external URLs.",
+  "url": "https://docs.datadoghq.com/api"
+ },
+ {
+  "app_id": 70,
+  "app": "Sentry",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Sentry provides webhooks through its Integration Platform to notify external services of events.",
+  "url": "https://docs.sentry.io/api/guides/integration-platform/"
+ },
+ {
+  "app_id": 71,
+  "app": "Notion",
+  "field": "auth_methods",
+  "pass1_value": [
+   "OAuth2",
+   "Bearer token",
+   "Basic"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "reason": "The documentation explicitly mentions OAuth 2.0 and Bearer tokens for internal and personal access tokens, but does not mention Basic authentication.",
+  "url": "https://developers.notion.com/reference/authentication"
+ },
+ {
+  "app_id": 71,
+  "app": "Notion",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "There is no mention of an official Model Context Protocol (MCP) implementation in Notion's developer documentation.",
+  "url": "https://developers.notion.com"
+ },
+ {
+  "app_id": 72,
+  "app": "Airtable",
+  "field": "api_type",
+  "pass1_value": "MCP only",
+  "corrected_value": "REST",
+  "reason": "While Airtable recently launched an MCP server, its primary and most widely used interface is a robust REST API.",
+  "url": "https://airtable.com/developers"
+ },
+ {
+  "app_id": 72,
+  "app": "Airtable",
+  "field": "api_breadth",
+  "pass1_value": "small",
+  "corrected_value": "large",
+  "reason": "Airtable's API is extensive, covering record manipulation, schema management (bases/tables/fields), and metadata.",
+  "url": "https://airtable.com/developers"
+ },
+ {
+  "app_id": 72,
+  "app": "Airtable",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Airtable has a well-documented Webhooks API for monitoring changes to records and tables.",
+  "url": "https://airtable.com/developers"
+ },
+ {
+  "app_id": 74,
+  "app": "Jira",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Jira has extensive webhook support, as listed in the REST API v3 documentation.",
+  "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+ },
+ {
+  "app_id": 75,
+  "app": "Asana",
+  "field": "auth_methods",
+  "pass1_value": [
+   "OAuth2",
+   "Bearer token",
+   "Session/cookie"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "reason": "Asana uses OAuth 2.0 and Bearer tokens (PATs/Service Accounts); session/cookie is not a supported method for API authentication.",
+  "url": "https://developers.asana.com/docs/authentication"
+ },
+ {
+  "app_id": 75,
+  "app": "Asana",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "While Asana provides an llms.txt and OpenAPI spec for AI agents, they do not have an official Model Context Protocol (MCP) server implementation.",
+  "url": "https://developers.asana.com/docs/authentication"
+ },
+ {
+  "app_id": 79,
+  "app": "Smartsheet",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Smartsheet has a well-documented Webhooks API for real-time data changes.",
+  "url": "https://smartsheet.com/developers"
+ },
+ {
+  "app_id": 79,
+  "app": "Smartsheet",
+  "field": "verdict",
+  "pass1_value": "yellow",
+  "corrected_value": "green",
+  "reason": "Smartsheet offers a mature REST API, official SDKs, and a new official MCP server, making it a top-tier integration candidate.",
+  "url": "https://smartsheet.com/developers"
+ },
+ {
+  "app_id": 80,
+  "app": "Harvest",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "There is no evidence of an official Model Context Protocol (MCP) server provided by Harvest; existing implementations are community-driven.",
+  "url": "https://help.getharvest.com/api-v2/"
+ },
+ {
+  "app_id": 80,
+  "app": "Harvest",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Harvest provides a dedicated Webhooks API for real-time event notifications, which is a standard part of their V2 API.",
+  "url": "https://help.getharvest.com/api-v2/"
+ },
+ {
+  "app_id": 83,
+  "app": "Binance",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "No mention of an official Model Context Protocol (MCP) server in the documentation or platform features.",
+  "url": "https://docs.binance.us/"
+ },
+ {
+  "app_id": 83,
+  "app": "Binance",
+  "field": "has_webhooks",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "Binance uses WebSockets (User Data Streams) rather than traditional webhooks for real-time account and market updates.",
+  "url": "https://docs.binance.us/"
+ },
+ {
+  "app_id": 83,
+  "app": "Binance",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "Some claims made by the agent (such as official MCP and webhooks) are inaccurate, lowering the verdict to yellow.",
+  "url": "https://docs.binance.us/"
+ },
+ {
+  "app_id": 85,
+  "app": "iPayX",
+  "field": "auth_methods",
+  "pass1_value": [],
+  "corrected_value": [
+   "API key",
+   "Bearer token",
+   "None (public)"
+  ],
+  "reason": "The service supports unauthenticated public endpoints as well as API keys/Bearer tokens for advanced features like live quotes and forensic reports.",
+  "url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+ },
+ {
+  "app_id": 85,
+  "app": "iPayX",
+  "field": "access_model",
+  "pass1_value": "contact_sales",
+  "corrected_value": "self_serve_free",
+  "reason": "Free tiers are available instantly (no signup required for basic tools, free keys on ipayx.ai), so contact_sales is incorrect.",
+  "url": "https://mcpservers.org/servers/ipayx-technologies/mcp-fx-audit"
+ },
+ {
+  "app_id": 86,
+  "app": "QuickBooks",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "There is no official Model Context Protocol (MCP) server provided by Intuit.",
+  "url": "https://developer.intuit.com/app/developer/qbo/docs/develop"
+ },
+ {
+  "app_id": 87,
+  "app": "Xero",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Xero provides a robust webhooks implementation for events in the Accounting and Payroll APIs.",
+  "url": "https://developer.xero.com/documentation/guides/webhooks/overview/"
+ },
+ {
+  "app_id": 88,
+  "app": "Brex",
+  "field": "auth_methods",
+  "pass1_value": [
+   "Bearer token",
+   "API key",
+   "OAuth2"
+  ],
+  "corrected_value": [
+   "Bearer token"
+  ],
+  "reason": "Brex documentation specifies generating a user token and passing it in headers via Bearer authentication.",
+  "url": "https://developer.brex.com/guides/authentication"
+ },
+ {
+  "app_id": 90,
+  "app": "PitchBook",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "No official Model Context Protocol (MCP) server exists for PitchBook.",
+  "url": "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "auth_methods",
+  "pass1_value": [
+   "Bearer token",
+   "OAuth2",
+   "Basic",
+   "API key"
+  ],
+  "corrected_value": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "reason": "Evidence explicitly states OAuth2.0 and Bearer token usage, but does not mention Basic or API key.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "api_breadth",
+  "pass1_value": "small",
+  "corrected_value": "large",
+  "reason": "The API contains numerous endpoints covering Orders, Menus, Delivery, Finance, Inventory, Storefront, and Reports, indicating a large breadth.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "has_official_mcp",
+  "pass1_value": true,
+  "corrected_value": false,
+  "reason": "No Model Context Protocol (MCP) is mentioned in the developer documentation.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Evidence clearly lists an extensive section for Webhooks.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 92,
+  "app": "Otter AI",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "Due to several inaccurate claims by the research agent (auth methods, breadth, webhooks, mcp), the verdict should be yellow.",
+  "url": "https://developer-guides.tryotter.com/api-reference/"
+ },
+ {
+  "app_id": 96,
+  "app": "Devin",
+  "field": "access_model",
+  "pass1_value": "self_serve_free",
+  "corrected_value": "paid_only",
+  "reason": "Access requires Individual and Teams plans or enterprise setup; not self_serve_free.",
+  "url": "https://docs.devin.ai"
+ },
+ {
+  "app_id": 96,
+  "app": "Devin",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "Access model was incorrect (listed as free instead of paid plans), requiring a correction.",
+  "url": "https://docs.devin.ai"
+ },
+ {
+  "app_id": 97,
+  "app": "higgsfield",
+  "field": "has_webhooks",
+  "pass1_value": false,
+  "corrected_value": true,
+  "reason": "Documentation explicitly mentions webhooks support and configuration.",
+  "url": "https://videogenapi.com/higgsfield_v1-api"
+ },
+ {
+  "app_id": 97,
+  "app": "higgsfield",
+  "field": "verdict",
+  "pass1_value": "green",
+  "corrected_value": "yellow",
+  "reason": "Webhooks presence was missed by the agent, requiring a minor correction.",
+  "url": "https://videogenapi.com/higgsfield_v1-api"
  }
 ]
