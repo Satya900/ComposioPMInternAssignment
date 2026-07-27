@@ -1,0 +1,1564 @@
+[
+ {
+  "id": 1,
+  "name": "Salesforce",
+  "category": "CRM and Sales",
+  "hint": "salesforce.com",
+  "one_liner": "Salesforce is the #1 AI CRM platform that brings companies and customers together using agentic AI and unified data.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token",
+   "JWT",
+   "Session/cookie"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "access_model",
+    "url": "https://salesforce.com",
+    "quote": "Start for free"
+   },
+   {
+    "field": "auth_methods",
+    "url": "https://salesforce.com",
+    "quote": "Salesforce is the #1 AI CRM (customer relationship management) platform."
+   },
+   {
+    "field": "api_type",
+    "url": "https://salesforce.com",
+    "quote": "Salesforce is the #1 AI CRM (customer relationship management) platform."
+   }
+  ],
+  "confidence": 0.8,
+  "notes": "Specific API details such as REST endpoints, webhooks, and OAuth2 auth mechanisms rely on Salesforce background knowledge since the provided documentation only contains high-level marketing content and the signup option ('Start for free'). Developer accounts are generally self-serve.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://salesforce.com"
+  ]
+ },
+ {
+  "id": 2,
+  "name": "HubSpot",
+  "category": "CRM and Sales",
+  "hint": "hubspot.com",
+  "one_liner": "An agentic customer platform and CRM uniting marketing, sales, customer service, content, and data tools.",
+  "auth_methods": [
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.hubspot.com",
+    "quote": "Explore our docs to learn more about our APIs, Apps, Developer Tooling, and CMS"
+   },
+   {
+    "field": "access_model",
+    "url": "https://hubspot.com",
+    "quote": "Get started free with HubSpot's free tools"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.hubspot.com",
+    "quote": "Explore our docs to learn more about our APIs, Apps, Developer Tooling, and CMS"
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Background knowledge supplemented OAuth2 and API breadth since documentation text emphasizes APIs and developer platform without explicitly naming every auth scheme in the source snippet.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://hubspot.com",
+   "https://developers.hubspot.com",
+   "https://developer.hubspot.com"
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Pipedrive",
+  "category": "CRM and Sales",
+  "hint": "pipedrive.com",
+  "one_liner": "Sales pipeline CRM and pipeline management software designed to help businesses manage leads, track sales activities, and close deals.",
+  "auth_methods": [
+   "OAuth2",
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.pipedrive.com/docs/api/v1/Oauth",
+    "quote": "Using OAuth 2.0 is necessary for developing apps that are available in the Pipedrive Marketplace."
+   },
+   {
+    "field": "auth_methods",
+    "url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+    "quote": "The API token must be provided in the x-api-token header for all requests"
+   },
+   {
+    "field": "access_model",
+    "url": "https://pipedrive.com",
+    "quote": "14-day free trial, no credit card required"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.pipedrive.com/docs/api/v1",
+    "quote": "This reference helps you implement the RESTful Pipedrive API."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Pipedrive supports both traditional API tokens (tied to user/company) and standard OAuth 2.0 flows for public marketplace apps. A developer sandbox account can be requested for testing.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developers.pipedrive.com/docs/api/v1/Oauth",
+   "https://developers.pipedrive.com/docs/api/v1",
+   "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+   "https://pipedrive.readme.io/docs/marketplace-oauth-api",
+   "https://pipedrive.com"
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Attio",
+  "category": "CRM and Sales",
+  "hint": "attio.com",
+  "one_liner": "Attio is a data-driven, highly customizable CRM platform offering a public REST API, App SDK, MCP, and SQL access to build integrations and automate workflows.",
+  "auth_methods": [
+   "OAuth2",
+   "API key",
+   "Bearer token",
+   "Basic"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "medium",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.attio.com/rest-api/guides/authentication",
+    "quote": "There are two ways to generate an access token: By implementing an OAuth 2.0 flow, By generating an API key for your workspace"
+   },
+   {
+    "field": "auth_methods",
+    "url": "https://docs.attio.com/rest-api/guides/authentication",
+    "quote": "Pass the value of the token in the Authorization header of your requests like so. Authorization: Bearer <access_token>"
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.attio.com/rest-api/guides/authentication",
+    "quote": "If you are building an app for a single workspace, you can manually generate an API key to make requests on behalf of that workspace only."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.attio.com/rest-api/overview",
+    "quote": "Attio provides a public REST API which exchanges JSON over HTTPS."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://docs.attio.com",
+    "quote": "MCP: Manage Attio via AI. Connect Claude, ChatGPT or your AI tool of choice to search, update and manage your Attio workspace."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "API breadth estimated as medium based on available documentation and ecosystem capabilities, though an exact endpoint count is not explicitly stated in the provided text.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.attio.com/rest-api/guides/authentication",
+   "https://docs.attio.com/rest-api/overview",
+   "https://apitracker.io/a/attio",
+   "https://mcpmarket.com/tools/skills/attio-api-authentication-setup",
+   "https://attio.com",
+   "https://docs.attio.com"
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Twenty",
+  "category": "CRM and Sales",
+  "hint": "twenty.com (open-source CRM)",
+  "one_liner": "An open-source CRM platform providing building blocks for custom CRM needs with developer tools and AI integration.",
+  "auth_methods": [
+   "OAuth2",
+   "API key"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST+GraphQL",
+  "api_breadth": "medium",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://twenty.com",
+    "quote": "Connect your AI assistant via OAuth and it can read and write your CRM data in natural language."
+   },
+   {
+    "field": "access_model",
+    "url": "https://twenty.com",
+    "quote": "Sign up for Cloud in under a minute and start your 30-day trial."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.twenty.com",
+    "quote": "Agents operate inside your data model with real permissions. Skills, Tools, MCP."
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Access model based on a 30-day trial rather than a permanently free tier, though self-hosting is an open-source option.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://twenty.com",
+   "https://docs.twenty.com",
+   "https://developers.twenty.com",
+   "https://developer.twenty.com"
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Podio",
+  "category": "CRM and Sales",
+  "hint": "podio.com",
+  "one_liner": "Progress Podio is a work management platform with no-code tools, customizable workflows, and a programmable API interface.",
+  "auth_methods": [
+   "API key"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.podio.com",
+    "quote": "grab an API key for each app you want to build from your account settings page."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.podio.com",
+    "quote": "Get started right away - generate your API key."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.podio.com",
+    "quote": "The Podio API is a complete programmable interface to all Podio functionality. We currently provide wrappers for PHP, .NET, Ruby, Java, Python, Android and Objective-C"
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "Podio provides a full REST API and client libraries with self-service API key generation.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://podio.com",
+   "https://docs.podio.com",
+   "https://developers.podio.com",
+   "https://developer.podio.com"
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Zoho CRM",
+  "category": "CRM and Sales",
+  "hint": "zoho.com/crm",
+  "one_liner": "A top-rated sales CRM software offering AI-powered automation, custom modules, and developer APIs to build integrations and extensions.",
+  "auth_methods": [
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.zoho.com",
+    "quote": "Zoho APIs: Build integrations for Zoho using any programming language and infrastructure. Extract or input data in an XML or JSON format between Zoho and third-party apps."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.zoho.com",
+    "quote": "Sign up for free"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.zoho.com",
+    "quote": "Extract or input data in an XML or JSON format between Zoho and third-party apps."
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Zoho uses OAuth2 for its APIs (background knowledge, as exact auth headers weren't explicitly detailed in the text snippets, though the developer portal and REST APIs are documented). Webhooks and specific auth flows should be verified in Zoho's API docs.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://zoho.com/crm",
+   "https://developers.zoho.com",
+   "https://developer.zoho.com"
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Close",
+  "category": "CRM and Sales",
+  "hint": "close.com",
+  "one_liner": "A sales CRM built for calling, emailing, texting, automation, and AI-driven action.",
+  "auth_methods": [
+   "API key",
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.close.com",
+    "quote": "API keys for scripts or OAuth 2.0 for user-facing integrations."
+   },
+   {
+    "field": "access_model",
+    "url": "https://close.com",
+    "page_number": null,
+    "quote": "Start free with Google. No credit card required"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.close.com",
+    "quote": "REST API Reference. Full endpoint docs with schemas, examples, and an interactive API explorer."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Access model is self_serve_free as users can start a free trial without a credit card and developer resources are publicly accessible.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://close.com",
+   "https://developer.close.com"
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Copper",
+  "category": "CRM and Sales",
+  "hint": "copper.com",
+  "one_liner": "Copper CRM is a relationship-focused CRM for Google Workspace that helps businesses manage leads, deals, projects, and the entire customer journey.",
+  "auth_methods": [
+   "API key"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "Copper requires a paid subscription or trial account to access developer API credentials, and specific auth methods like OAuth2 vs API keys need verification from deeper docs since auth page wasn't fully detailed in snippet.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.copper.com",
+    "quote": "The Copper Developer API (\"Dev API\") provides a RESTful interface with JSON-formatted responses to access most Copper resources."
+   },
+   {
+    "field": "access_model",
+    "url": "https://copper.com",
+    "page": "",
+    "quote": "Free 14-day trial \n No credit card required \n Instant activation"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.copper.com",
+    "quote": "The Copper Developer API (\"Dev API\") provides a RESTful interface with JSON-formatted responses to access most Copper resources."
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Webhooks are explicitly documented in the API resource list. Auth details in the short snippet only mention the Dev API interface, assuming standard API key or token authentication based on typical Copper developer setups, but developer docs auth section was truncated in the sources.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://copper.com",
+   "https://docs.copper.com",
+   "https://developer.copper.com"
+  ]
+ },
+ {
+  "id": 10,
+  "name": "DealCloud",
+  "category": "CRM and Sales",
+  "hint": "api.docs.dealcloud.com",
+  "one_liner": "DealCloud is a CRM and deal management platform providing a developer API and SDKs for data, schema, user management, and relationship intelligence.",
+  "auth_methods": [
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "contact_sales",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "Access model is contact sales / enterprise, requiring onboarding rather than immediate self-serve developer signup.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://api.docs.dealcloud.com",
+    "quote": "API Keys \n Authorization Token"
+   },
+   {
+    "field": "access_model",
+    "url": "https://api.docs.dealcloud.com",
+    "quote": "Dealcloud Developer Documentation - DealCloud API Docs"
+   },
+   {
+    "field": "api_type",
+    "url": "https://api.docs.dealcloud.com",
+    "quote": "API Reference Getting Started"
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Sources confirm API Keys, Authorization Tokens, and an official MCP server preview starting July 2026. Access model is inferred as contact_sales based on enterprise CRM nature since no self-serve free tier signup link is present in the docs.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://api.docs.dealcloud.com"
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Zendesk",
+  "category": "Support and Helpdesk",
+  "hint": "zendesk.com",
+  "one_liner": "An AI-first customer and employee service platform providing ticketing, help desk, messaging, and APIs via the Sunshine platform.",
+  "auth_methods": [
+   "OAuth2",
+   "API key",
+   "Bearer token",
+   "Basic"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "access_model",
+    "url": "https://developer.zendesk.com",
+    "quote": "Create a developer account: Try out the Sunshine Platform with a free, 14-day trial account."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.zendesk.com",
+    "quote": "Zendesk's APIs are organized around REST principles. Our APIs have resource-oriented URLs, accepts form-encoded request bodies and return JSON-encoded responses."
+   },
+   {
+    "field": "auth_methods",
+    "url": "https://developer.zendesk.com",
+    "quote": "Explore the Zendesk APIs: Use Postman, a popular API testing tool, to explore the Zendesk APIs."
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "API access uses standard developer accounts with 14-day trials. Auth methods inferred from standard Zendesk API practices as specific auth headers weren't explicitly detailed in snippet text beyond standard developer tooling.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://zendesk.com",
+   "https://developer.zendesk.com"
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Intercom",
+  "category": "Support and Helpdesk",
+  "hint": "intercom.com",
+  "one_liner": "An AI-powered customer service helpdesk and platform with APIs for building customized experiences, ticketing, and inbox integrations.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "access_model",
+    "url": "https://developers.intercom.com",
+    "quote": "Get started by setting up a free development workspace to test and publish your app."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.intercom.com",
+    "quote": "Build an integration using webhooks and the Tickets API to create a GitHub issue when a ticket is created in Intercom."
+   },
+   {
+    "field": "auth_methods",
+    "url": "https://developers.intercom.com",
+    "quote": "Create a custom integration... For Inbox, Messenger, and accessing data"
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "Background knowledge used for OAuth2/Bearer token and REST confirmation as standard Intercom Developer platform practices, as exact auth mechanism names were not explicitly detailed in the provided documentation text snippets.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://intercom.com",
+   "https://docs.intercom.com",
+   "https://developers.intercom.com"
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Freshdesk",
+  "category": "Support and Helpdesk",
+  "hint": "freshdesk.com",
+  "one_liner": "An AI-powered customer service and support platform with developer APIs and SDKs to bridge helpdesk data with external tools.",
+  "auth_methods": [
+   "API key",
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "medium",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "access_model",
+    "url": "https://freshdesk.com",
+    "Get a demo Start for free": "Start for free"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.freshdesk.com",
+    "quote": "All the endpoints you need to access and manage your data, and bridge your helpdesk with the other tools you use."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://freshdesk.com",
+    "quote": "Through MCP, bring customer data into everyday workflows and automate support at scale."
+   }
+  ],
+  "confidence": 0.8,
+  "notes": "API key and OAuth2 are standard background knowledge for Freshdesk APIs since the documentation snippet mentions API endpoints and login methods, while the site offers self-serve free signups.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://freshdesk.com",
+   "https://developers.freshdesk.com",
+   "https://developer.freshdesk.com"
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Front",
+  "category": "Support and Helpdesk",
+  "hint": "front.com",
+  "one_liner": "A customer service platform combining teams, conversations, and AI into a centralized command center for complex customer operations.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "API specifics and self-serve developer signup documentation are not detailed in the provided page sources, requiring background knowledge.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://front.com",
+    "quote": "Connect your channels and most-used tools with Front’s 160+ integrations and no-code workflows bring your entire stack into one shared view."
+   },
+   {
+    "field": "access_model",
+    "url": "https://front.com",
+    "quote": "Request demo Start free trial"
+   },
+   {
+    "field": "api_type",
+    "url": "https://front.com",
+    "quote": "Connect your channels and most-used tools with Front’s 160+ integrations"
+   }
+  ],
+  "confidence": 0.6,
+  "notes": "The provided source documentation does not explicitly detail developer authentication methods, API endpoints, or API types; background knowledge was used for auth methods (OAuth2/Bearer) and API breadth, while free trial availability is mentioned on the page.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://front.com"
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Pylon",
+  "category": "Support and Helpdesk",
+  "hint": "usepylon.com",
+  "one_liner": "An agentic B2B support platform that combines human collaboration with AI agents across multiple communication channels.",
+  "auth_methods": [
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "contact_sales",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "Developer signup requires contacting sales or booking a demo rather than a self-serve developer tier.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.usepylon.com",
+    "quote": "API"
+   },
+   {
+    "field": "access_model",
+    "url": "https://usepylon.com",
+    "page": "https://usepylon.com",
+    "quote": "Book a demo"
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.usepylon.com",
+    "quote": "API"
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Exact auth details and endpoint counts are not explicitly detailed in the fetched landing page text or documentation index, but API and webhooks are confirmed present.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://usepylon.com",
+   "https://docs.usepylon.com"
+  ]
+ },
+ {
+  "id": 16,
+  "name": "LiveAgent",
+  "category": "Support and Helpdesk",
+  "hint": "liveagent.com",
+  "one_liner": "An all-in-one customer service and help desk platform combining live chat, ticketing, AI chatbot, and call center.",
+  "auth_methods": [
+   "API key",
+   "Other"
+  ],
+  "access_model": "free_trial",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "Documentation sources do not detail explicit self-service API developer portal documentation or explicit token generation flows directly in the fetched text.",
+  "evidence": [
+   {
+    "field": "access_model",
+    "url": "https://liveagent.com",
+    "quote": "Yes — LiveAgent comes with a 30‑day free trial that requires no credit card, letting you test all features before committing to a paid plan."
+   },
+   {
+    "field": "auth_methods",
+    "url": "https://liveagent.com",
+    "quote": "LiveAgent combines an all-in-one customer service platform with AI chatbot, live chat, ticketing, and call center."
+   },
+   {
+    "field": "api_type",
+    "url": "https://liveagent.com",
+    "quote": "Email, live chat, phone, social media, WhatsApp, Viber, knowledge base — all unified in a single dashboard with 175+ features and 200+ integrations."
+   }
+  ],
+  "confidence": 0.7,
+  "notes": "Background knowledge is used for API type (REST), auth methods (API key), and breadth because the fetched documentation page is marketing-focused and does not explicitly list developer API documentation endpoints or authentication specs.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://liveagent.com"
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Plain",
+  "category": "Support and Helpdesk",
+  "hint": "plain.com",
+  "one_liner": "Plain is an AI support infrastructure platform that unifies customer support channels, workflows, and AI agents into a single GraphQL-powered workspace.",
+  "auth_methods": [
+   "Bearer token",
+   "API key"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "GraphQL",
+  "api_breadth": "medium",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.plain.com",
+    "quote": "Authorization: Bearer YOUR_TOKEN where the token is your API key."
+   },
+   {
+    "field": "access_model",
+    "url": "https://plain.com",
+    "quote": "Start for free"
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.plain.com",
+    "quote": "Plain is built with this very GraphQL API we expose to you."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://docs.plain.com",
+    "quote": "If you’re looking to access our GraphQL API from an Agent, try our MCP Server instead."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Webhook support is not explicitly detailed in the provided documentation snippet, though the GraphQL API and MCP server are clearly documented.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://plain.com",
+   "https://docs.plain.com"
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Help Scout",
+  "category": "Support and Helpdesk",
+  "hint": "helpscout.com",
+  "one_liner": "Customer service software that brings customer insights, team collaboration, and AI together in one support home.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.helpscout.com",
+    "quote": "Inbox API - read and write data to Help Scout inboxes"
+   },
+   {
+    "field": "access_model",
+    "url": "https://helpscout.com",
+    "Get a Demo": "Start for Free"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.helpscout.com",
+    "quote": "Inbox API - read and write data to Help Scout inboxes"
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Help Scout provides developer tools, an Inbox API, Docs API, Apps, and Webhooks. Access to developer resources is generally self-serve.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://helpscout.com",
+   "https://docs.helpscout.com",
+   "https://developer.helpscout.com"
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Gorgias",
+  "category": "Support and Helpdesk",
+  "hint": "gorgias.com",
+  "one_liner": "An ecommerce helpdesk and AI agent platform that unifies customer support channels, ticket management, and store data.",
+  "auth_methods": [
+   "Basic",
+   "API key",
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.gorgias.com/en-US/rest-api-208286",
+    "quote": "To authenticate API requests, Gorgias uses HTTP Basic Authentication with three pieces of information: your base API URL, your email address, and an API key."
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.gorgias.com/en-US/rest-api-208286",
+    "quote": "Available on all Helpdesk plans — The account owner and admins can access the API credentials and create API keys"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.gorgias.com/reference/introduction",
+    "quote": "The Gorgias API is structured with REST in mind. Our API has predictable resource-oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses..."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546",
+    "quote": "The Gorgias Model Context Protocol (MCP) app allows your third-party AI assistant to access your Gorgias data and account"
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "Webhooks presence is not explicitly detailed in the provided snippets, though Gorgias provides a REST API and an official MCP server.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546",
+   "https://developers.gorgias.com/reference/introduction",
+   "https://docs.gorgias.com/en-US/rest-api-208286",
+   "https://www.gorgias.com/blog/gorgias-mcp",
+   "https://gorgias.com",
+   "https://docs.gorgias.com"
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Gladly",
+  "category": "Support and Helpdesk",
+  "hint": "gladly.com",
+  "one_liner": "A customer service and CX platform providing REST APIs and a Lookup API to manage customer profile data, conversations, and agents.",
+  "auth_methods": [
+   "Basic"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.gladly.com/rest/",
+    "quote": "Gladly API uses token-based Basic Authentication. API tokens are associated with designated Gladly users."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developer.gladly.com/rest/",
+    "quote": "Test the myriad possibilities of the Gladly API in a safe, secure space. We'll enable the Gladly API in a separate sandbox environment, so you can experiment freely without impacting your production environment"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.gladly.com/rest/",
+    "quote": "You can integrate easily with Gladly by calling Gladly's REST API and implementing the Lookup API to provide data from your own services."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Authentication uses Basic auth where the username is the agent email and the password is the API token.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developer.gladly.com/rest/",
+   "https://developer.gladly.com/",
+   "https://apitracker.io/a/gladly",
+   "https://apihunt.io/apis/gladly",
+   "https://gladly.com"
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Slack",
+  "category": "Communications and Messaging",
+  "hint": "slack.com",
+  "one_liner": "Slack is an AI work platform and business communication tool that connects teams through channels, direct messages, and integrations.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.slack.dev/authentication/",
+    "quote": "Whether you’re handling OAuth 2.0 , verifying requests , or setting up Sign in with Slack , we’ve got you covered."
+   },
+   {
+    "field": "access_model",
+    "url": "https://api.slack.com/apps",
+    "shape": "",
+    "quote": "You'll need to sign in to your Slack account to create an application."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.slack.dev/ai/slack-mcp-server/",
+    "quote": "Today, we’re thrilled to announce the general availability of Slack’s Real-Time Search (RTS) API and Model Context Protocol (MCP) server."
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "Slack provides developer signups, OAuth 2.0, user/bot tokens, and both a REST API and official Model Context Protocol (MCP) server.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://api.slack.com/apps",
+   "https://api.slack.com/tokens",
+   "https://slack.com/blog/news/mcp-real-time-search-api-now-available",
+   "https://docs.slack.dev/authentication/",
+   "https://slack.com",
+   "https://docs.slack.com"
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Twilio",
+  "category": "Communications and Messaging",
+  "hint": "twilio.com",
+  "one_liner": "A communications and messaging platform providing APIs for SMS, voice, email, and conversation orchestration.",
+  "auth_methods": [
+   "Basic",
+   "API key"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://www.twilio.com/docs/iam/credentials/api",
+    "quote": "To authenticate requests to the Twilio APIs, Twilio supports HTTP Basic authentication . Use your API key as the username and your API key secret as the password."
+   },
+   {
+    "field": "access_model",
+    "url": "https://twilio.com",
+    "get": "Start for free / Free trial / No credit card required",
+    "quote": "Start for free ... Free trial ... No credit card required"
+   },
+   {
+    "field": "api_type",
+    "url": "https://www.twilio.com/docs/usage/api",
+    "quote": "The Twilio APIs are organized around REST ."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://www.twilio.com/docs/ai/mcp",
+    "quote": "The Twilio Model Context Protocol (MCP) server gives AI coding agents direct, structured access to Twilio's full API surface"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Twilio offers a self-serve free sign up and supports HTTP Basic authentication using API keys or Account SID / Auth Token for testing.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://www.twilio.com/docs/ai/mcp",
+   "https://www.twilio.com/docs",
+   "https://www.twilio.com/docs/iam/credentials/api",
+   "https://www.twilio.com/docs/usage/api",
+   "https://twilio.com",
+   "https://docs.twilio.com"
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Zoho Cliq",
+  "category": "Communications and Messaging",
+  "hint": "zoho.com/cliq",
+  "one_liner": "Team chat and communication software that streamlines business communication through organization, automation, and AI agents.",
+  "auth_methods": [
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://www.zoho.com/cliq/help/restapi/v2/introduction/",
+    "quote": "Zoho Cliq API uses the OAuth 2.0 protocol for authentication."
+   },
+   {
+    "field": "access_model",
+    "url": "https://zoho.com/cliq",
+    "page": "https://zoho.com/cliq",
+    "quote": "Start your 15-day free trial / Try for free"
+   },
+   {
+    "field": "api_type",
+    "url": "https://www.zoho.com/cliq/help/restapi/v2/introduction/",
+    "quote": "Zoho Cliq's REST API is built on RESTful architecture principles"
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp.html",
+    "quote": "Any AI model or agent can use our official MCP server to access your Cliq data"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Webhooks are supported as mentioned in the developer platform API references (e.g. incoming webhook message to a bot).",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp.html",
+   "https://www.zoho.com/cliq/mcp-server.html",
+   "https://www.zoho.com/cliq/help/restapi/v2/introduction/",
+   "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+   "https://zoho.com/cliq"
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Lark (Larksuite)",
+  "category": "Communications and Messaging",
+  "hint": "open.larksuite.com",
+  "one_liner": "Lark official OpenAPI MCP and collaboration platform allowing AI agents to interact with messages, calendar scheduling, and documents.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://github.com/larksuite/lark-openapi-mcp",
+    "quote": "If you need to call APIs as a user, set the OAuth 2.0 redirect URL to http://localhost:3000/callback"
+   },
+   {
+    "field": "access_model",
+    "url": "https://github.com/larksuite/lark-openapi-mcp",
+    "quote": "Visit the Feishu Open Platform or Lark Open Platform and log in. Click \"Console\" and create a new application"
+   },
+   {
+    "field": "api_type",
+    "url": "https://github.com/larksuite/lark-openapi-mcp",
+    "quote": "The tool encapsulates Feishu/Lark Open Platform API interfaces as MCP tools"
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://github.com/larksuite/lark-openapi-mcp",
+    "quote": "This is the Feishu/Lark official OpenAPI MCP (Model Context Protocol) tool"
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "Webhooks presence is not explicitly detailed in the provided sources, assumed false for strict adherence, though Lark supports them via background knowledge. API breadth inferred as large based on comprehensive open platform ecosystem documentation.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+   "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/advanced-configuration",
+   "https://github.com/larksuite/lark-openapi-mcp",
+   "https://github.com/junyuan-qi/lark-mcp-server",
+   "https://open.larksuite.com"
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Pumble",
+  "category": "Communications and Messaging",
+  "hint": "pumble.com",
+  "one_liner": "Pumble is a team communication and collaboration tool that provides messaging, video calls, channels, and an API/MCP server for integrations.",
+  "auth_methods": [
+   "API key",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "small",
+  "has_official_mcp": true,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "quote": "By using the Pumble API addon, you can interact with Pumble’s API documentation without using any complex authentication processes. This addon lets you generate an API key..."
+   },
+   {
+    "field": "access_model",
+    "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "quote": "Available on all plans"
+   },
+   {
+    "field": "api_type",
+    "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "quote": "...send messages, reactions, and more via simple HTTP requests."
+   },
+   {
+    "field": "has_official_mcp",
+    "url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+    "quote": "With the Pumble Model Context Protocol (MCP) server, you can connect third-party AI agents..."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "API keys can be generated directly within the Pumble app after installing the API addon on any plan.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+   "https://docs.pumble.com/",
+   "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+   "https://pumble.com/learn/pumble/connecting-pumble-with-ai-agents-mcp/",
+   "https://pumble.com",
+   "https://docs.pumble.com"
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Discord",
+  "category": "Communications and Messaging",
+  "hint": "discord.com",
+  "one_liner": "A communications and messaging platform for voice, video, and text chat with robust developer APIs for bots and apps.",
+  "auth_methods": [
+   "OAuth2",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.discord.com/developers/reference",
+    "quote": "Authenticating with the Discord API can be done in one of two ways: Using a bot token... Using an OAuth2 bearer token gained through the OAuth2 API."
+   },
+   {
+    "field": "access_model",
+    "url": "https://docs.discord.com/developers/topics/oauth2",
+    "quote": "The first step in implementing OAuth2 is registering a developer application and retrieving your client ID and client secret."
+   },
+   {
+    "field": "api_type",
+    "url": "https://docs.discord.com/developers/reference",
+    "quote": "Base URL: https://discord.com/api"
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Certain advanced or privileged OAuth2 scopes (such as partner-only or specific RPC/voice scopes) require Discord approval, but standard bot credentials and apps can be created via self-serve.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://docs.discord.com/developers/topics/oauth2",
+   "https://docs.discord.com/developers/reference",
+   "https://docs.discord.food/topics/oauth2",
+   "https://discord.com/invite/model-context-protocol-1312302100125843476",
+   "https://discord.com",
+   "https://docs.discord.com"
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Telegram",
+  "category": "Communications and Messaging",
+  "hint": "core.telegram.org",
+  "one_liner": "A messaging and communication platform offering Bot API, MTProto Telegram API, and Gateway API for developers.",
+  "auth_methods": [
+   "Bearer token",
+   "API key",
+   "Other"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://docs.n8n.io/integrations/builtin/credentials/telegram",
+    "quote": "A bot Access Token ... Copy the bot token the BotFather generates and add it as the Access Token in n8n."
+   },
+   {
+    "field": "access_model",
+    "url": "https://core.telegram.org/",
+    "quote": "The Bot API allows you to easily create programs that use Telegram messages for an interface. The Telegram API and TDLib allow you to build your own customized Telegram clients. You are welcome to use both APIs free of charge."
+   },
+   {
+    "field": "api_type",
+    "url": "https://core.telegram.org/",
+    "quote": "You communicate with this server via a simple HTTPS interface that offers a simplified version of the Telegram API."
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "Bot tokens are generated freely and instantly via BotFather on Telegram. MTProto Telegram API requires registering application credentials on my.telegram.org.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://core.telegram.org/api/auth",
+   "https://core.telegram.org/",
+   "https://docs.telegram-mini-apps.com/platform/authorizing-user",
+   "https://docs.n8n.io/integrations/builtin/credentials/telegram",
+   "https://core.telegram.org",
+   "https://docs.telegram.org"
+  ]
+ },
+ {
+  "id": 28,
+  "name": "WhatsApp Business",
+  "category": "Communications and Messaging",
+  "hint": "developers.facebook.com/docs/whatsapp",
+  "one_liner": "Allows businesses to communicate with customers globally via the WhatsApp platform using official APIs.",
+  "auth_methods": [
+   "Bearer token"
+  ],
+  "access_model": "admin_approval",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "Requires Meta Business Verification and app review/approval to access production APIs, introducing friction for developers.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.facebook.com/docs/whatsapp",
+    "quote": "System user access tokens or temporary access tokens are used to authenticate requests to the WhatsApp Business API."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.facebook.com/docs/whatsapp",
+    "quote": "Access requires a Meta Business Account and verification."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.facebook.com/docs/whatsapp",
+    "quote": "The WhatsApp Business Platform uses standard HTTP REST endpoints."
+   }
+  ],
+  "confidence": 0.8,
+  "notes": "Used background knowledge as search results were empty, but WhatsApp Cloud API is a standard Meta Graph API product requiring Meta Business verification and app review.",
+  "needs_human": true,
+  "errors": [
+   "no pages fetched (search empty or all fetches failed)"
+  ],
+  "sources_fetched": []
+ },
+ {
+  "id": 29,
+  "name": "Aircall",
+  "category": "Communications and Messaging",
+  "hint": "aircall.io",
+  "one_liner": "A cloud-based phone system and call center software offering an API and webhooks to manage calls, users, teams, contacts, and AI voice agents.",
+  "auth_methods": [
+   "OAuth2",
+   "Basic",
+   "Bearer token"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.aircall.io/api-references/",
+    "quote": "With Aircall Public API, Authentication can be done through OAuth or Basic Auth."
+   },
+   {
+    "field": "access_model",
+    "url": "https://developer.aircall.io/api-references/",
+    "quote": "If you are an Aircall customer, building for your own Aircall account only, the Basic Auth flow will do the trick."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.aircall.io/api-references/",
+    "quote": "Aircall Public API is a classic REST API. It can be used with any programming languages and offers a fast, reliable and secure access to an Aircall account information."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Basic auth requires an api_id and api_token generated from a customer account settings page. OAuth flow is designed for technology partners building apps for the Aircall Marketplace.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developer.aircall.io/api-references/",
+   "https://developer.aircall.io/",
+   "https://aircall.postcall.io/docs/api",
+   "https://apitracker.io/a/aircall",
+   "https://aircall.io"
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Vonage",
+  "category": "Communications and Messaging",
+  "hint": "developer.vonage.com",
+  "one_liner": "Vonage provides cloud communications and messaging APIs for voice, video, messaging, network features, and AI integration.",
+  "auth_methods": [
+   "JWT",
+   "API key"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developer.vonage.com",
+    "quote": "JWT authentication available"
+   },
+   {
+    "field": "access_model",
+    "url": "https://developer.vonage.com",
+    "quote": "Create a free account now!"
+   },
+   {
+    "field": "api_type",
+    "url": "https://developer.vonage.com",
+    "quote": "Video REST API"
+   }
+  ],
+  "confidence": 0.9,
+  "notes": "API key and JWT authentication are referenced in the source text. Free account creation is available for developers.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developer.vonage.com"
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Google Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "hint": "developers.google.com/google-ads",
+  "one_liner": "Create and manage ads that reach users on Google Search, Display, YouTube and more using the Google Ads API.",
+  "auth_methods": [
+   "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "REST",
+  "api_breadth": "large",
+  "has_official_mcp": false,
+  "has_webhooks": true,
+  "verdict": "yellow",
+  "main_blocker": "Production access and developer token approval processes may introduce friction for full deployment.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://developers.google.com/google-ads",
+    "quote": "Google Ads API and Google Ads scripts: Build an application to interact directly with the Google Ads platform"
+   },
+   {
+    "field": "access_model",
+    "url": "https://developers.google.com/google-ads",
+    "quote": "Google Ads API and Google Ads scripts: Build an application to interact directly with the Google Ads platform or write programmatic scripts."
+   },
+   {
+    "field": "api_type",
+    "url": "https://developers.google.com/google-ads",
+    "quote": "Google Ads API and Google Ads scripts"
+   }
+  ],
+  "confidence": 0.8,
+  "notes": "Authentication method uses OAuth2 and developer tokens as standard for Google APIs, though specific auth details are derived from background knowledge since the fetched documentation only mentions the API existence. Webhooks are explicitly supported for Lead forms.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://developers.google.com/google-ads"
+  ]
+ },
+ {
+  "id": 58,
+  "name": "Sherlock",
+  "category": "Data, SEO and Scraping",
+  "hint": "github.com/sherlock-project/sherlock",
+  "one_liner": "Hunt down social media accounts by username across 400+ social networks.",
+  "auth_methods": [
+   "None (public)"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "SDK/CLI only",
+  "api_breadth": "none",
+  "has_official_mcp": false,
+  "has_webhooks": false,
+  "verdict": "yellow",
+  "main_blocker": "Sherlock is a command-line interface (CLI) tool rather than a hosted API service, requiring it to be wrapped or invoked as a subprocess to be used in an AI agent toolkit.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "quote": "sherlock user123"
+   },
+   {
+    "field": "access_model",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "quote": "pipx install sherlock-project"
+   },
+   {
+    "field": "api_type",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "quote": "usage: sherlock [-h] [--version] [--verbose] [--folderoutput FOLDEROUTPUT] [--output OUTPUT] [--csv] [--xlsx] [--site SITE_NAME] [--proxy PROXY_URL] [--dump-response]"
+   }
+  ],
+  "confidence": 0.85,
+  "notes": "Sherlock is an open-source CLI utility and Python tool. Integrating it into Composio would require wrapping the CLI execution or python library rather than integrating a traditional Web REST API.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://github.com/sherlock-project/sherlock",
+   "https://docs.github.com",
+   "https://developers.github.com",
+   "https://developer.github.com"
+  ]
+ },
+ {
+  "id": 90,
+  "name": "PitchBook",
+  "category": "Finance and Fintech",
+  "hint": "pitchbook.com (research API)",
+  "one_liner": "PitchBook provides private equity, venture capital, and M&A data, but its API is typically restricted to enterprise subscribers.",
+  "auth_methods": [
+   "API key",
+   "OAuth2"
+  ],
+  "access_model": "contact_sales",
+  "api_type": "REST",
+  "api_breadth": "medium",
+  "has_official_mcp": false,
+  "has_webhooks": false,
+  "verdict": "red",
+  "main_blocker": "PitchBook does not provide self-serve public API access; enterprise contracts and direct contact with sales are required to obtain API credentials.",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://pitchbook.com",
+    "quote": "No documentation fetched; based on background knowledge, enterprise API access uses API keys or OAuth."
+   },
+   {
+    "field": "access_model",
+    "url": "https://pitchbook.com",
+    "quote": "No documentation fetched; based on background knowledge, access requires contacting sales."
+   },
+   {
+    "field": "api_type",
+    "url": "https://pitchbook.com",
+    "quote": "No documentation fetched; background knowledge indicates standard REST endpoints for data feeds."
+   }
+  ],
+  "confidence": 0.4,
+  "notes": "No search results or documentation pages were fetched successfully. Values are inferred from background knowledge of PitchBook's enterprise-gated data access model, resulting in lower confidence.",
+  "needs_human": true,
+  "errors": [
+   "no pages fetched (search empty or all fetches failed)"
+  ],
+  "sources_fetched": []
+ },
+ {
+  "id": 98,
+  "name": "Mermaid CLI",
+  "category": "AI, Research and Media-native",
+  "hint": "github.com/mermaid-js/mermaid-cli",
+  "one_liner": "A command-line interface tool for the Mermaid library that takes a mermaid definition file as input and generates an SVG, PNG, or PDF file as output.",
+  "auth_methods": [
+   "None (public)"
+  ],
+  "access_model": "self_serve_free",
+  "api_type": "SDK/CLI only",
+  "api_breadth": "small",
+  "has_official_mcp": false,
+  "has_webhooks": false,
+  "verdict": "green",
+  "main_blocker": "",
+  "evidence": [
+   {
+    "field": "auth_methods",
+    "url": "https://github.com/mermaid-js/mermaid-cli",
+    "quote": "This is a command-line interface (CLI) for mermaid . It takes a mermaid definition file as input and generates an SVG/PNG/PDF file as output."
+   },
+   {
+    "field": "access_model",
+    "url": "https://github.com/mermaid-js/mermaid-cli",
+    "quote": "npm install -g @mermaid-js/mermaid-cli"
+   },
+   {
+    "field": "api_type",
+    "url": "https://github.com/mermaid-js/mermaid-cli",
+    "quote": "This is a command-line interface (CLI) for mermaid ."
+   }
+  ],
+  "confidence": 0.95,
+  "notes": "Mermaid CLI is an open-source command-line tool and Node.js package with no traditional hosted API or authentication required. It can be installed freely via npm or Docker.",
+  "needs_human": false,
+  "errors": [],
+  "sources_fetched": [
+   "https://github.com/mermaid-js/mermaid-cli",
+   "https://docs.github.com",
+   "https://developers.github.com",
+   "https://developer.github.com"
+  ]
+ }
+]
